@@ -1,0 +1,5977 @@
+{
+ "title": "Pub Quiz",
+ "points": 1000,
+ "time_limit": 20,
+ "questions": [
+  {
+   "topic": "Harry Potter",
+   "text": "What is the name of Harry Potter's owl?",
+   "options": [
+    "Pigwidgeon",
+    "Errol",
+    "Hedwig",
+    "Crookshanks"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "Which platform does the Hogwarts Express leave from?",
+   "options": [
+    "9¾",
+    "10",
+    "11¾",
+    "7½"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "Who kills Dumbledore?",
+   "options": [
+    "Draco Malfoy",
+    "Severus Snape",
+    "Peter Pettigrew",
+    "Bellatrix Lestrange"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "Which Quidditch player is responsible for catching the Golden Snitch?",
+   "options": [
+    "Seeker",
+    "Chaser",
+    "Keeper",
+    "Beater"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "Which animal represents Slytherin house?",
+   "options": [
+    "Snake",
+    "Badger",
+    "Wolf",
+    "Lion"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "Which spell disarms an opponent?",
+   "options": [
+    "Stupefy",
+    "Lumos",
+    "Accio",
+    "Expelliarmus"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "Which of these is NOT one of the Deathly Hallows?",
+   "options": [
+    "The Elder Wand",
+    "The Sorting Hat",
+    "The Resurrection Stone",
+    "The Cloak of Invisibility"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "What is the name of Hagrid's three-headed dog?",
+   "options": [
+    "Buckbeak",
+    "Fluffy",
+    "Aragog",
+    "Norbert"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "What is the wizarding bank in Harry Potter called?",
+   "options": [
+    "Gringotts",
+    "Ollivanders",
+    "Honeydukes",
+    "Borgin & Burkes"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "Which potion is known as 'liquid luck'?",
+   "options": [
+    "Polyjuice Potion",
+    "Veritaserum",
+    "Felix Felicis",
+    "Amortentia"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "What form does Harry's Patronus take?",
+   "options": [
+    "A stag",
+    "A wolf",
+    "A doe",
+    "An otter"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "Who is revealed to be Ron's pet rat Scabbers?",
+   "options": [
+    "Barty Crouch Jr.",
+    "Sirius Black",
+    "Peter Pettigrew",
+    "Remus Lupin"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "In which book does the Triwizard Tournament take place?",
+   "options": [
+    "The Goblet of Fire",
+    "The Half-Blood Prince",
+    "The Prisoner of Azkaban",
+    "The Order of the Phoenix"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "What is Voldemort's birth name?",
+   "options": [
+    "Marvolo Riddle Jr.",
+    "Tom Marvolo Riddle",
+    "Thomas Salazar Riddle",
+    "Tom Slytherin Gaunt"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "How many Weasley children are there?",
+   "options": [
+    "8",
+    "6",
+    "7",
+    "5"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "Where must the One Ring be destroyed?",
+   "options": [
+    "Moria",
+    "Isengard",
+    "Barad-dûr",
+    "Mount Doom"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "Who is Frodo's loyal gardener and companion?",
+   "options": [
+    "Meriadoc Brandybuck",
+    "Samwise Gamgee",
+    "Peregrin Took",
+    "Gandalf"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "Which wizard betrays the Free Peoples and sides with Sauron?",
+   "options": [
+    "Gandalf",
+    "Saruman",
+    "Elrond",
+    "Radagast"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "What was Gollum's original name?",
+   "options": [
+    "Sméagol",
+    "Gríma",
+    "Bard",
+    "Déagol"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "In which Elven refuge is the Council of Elrond held?",
+   "options": [
+    "Minas Tirith",
+    "Edoras",
+    "Rivendell",
+    "Lothlórien"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "Who is the rightful heir to the throne of Gondor?",
+   "options": [
+    "Boromir",
+    "Aragorn",
+    "Faramir",
+    "Théoden"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "Which Elf is a member of the Fellowship of the Ring?",
+   "options": [
+    "Legolas",
+    "Celeborn",
+    "Elrond",
+    "Glorfindel"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "What is the name of Bilbo's sword?",
+   "options": [
+    "Sting",
+    "Glamdring",
+    "Orcrist",
+    "Andúril"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "Who wrote The Lord of the Rings?",
+   "options": [
+    "Terry Pratchett",
+    "J.R.R. Tolkien",
+    "George R.R. Martin",
+    "C.S. Lewis"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "What is the name of the dragon in The Hobbit?",
+   "options": [
+    "Glaurung",
+    "Drogon",
+    "Smaug",
+    "Ancalagon"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "How many members does the Fellowship of the Ring have?",
+   "options": [
+    "7",
+    "8",
+    "10",
+    "9"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "What is the name of Gandalf's horse?",
+   "options": [
+    "Arod",
+    "Shadowfax",
+    "Bill",
+    "Brego"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "Which of these characters is an Ent?",
+   "options": [
+    "Beorn",
+    "Radagast",
+    "Treebeard",
+    "Tom Bombadil"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "How many Rings of Power were given to Men?",
+   "options": [
+    "Three",
+    "Nine",
+    "One",
+    "Seven"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "What is the Hobbit home region called?",
+   "options": [
+    "The Shire",
+    "Rohan",
+    "Gondor",
+    "Mordor"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Dune",
+   "text": "Who wrote the novel Dune?",
+   "options": [
+    "Frank Herbert",
+    "Isaac Asimov",
+    "Arthur C. Clarke",
+    "Philip K. Dick"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Dune",
+   "text": "What is the desert planet in Dune called?",
+   "options": [
+    "Caladan",
+    "Giedi Prime",
+    "Arrakis",
+    "Kaitain"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Dune",
+   "text": "What is the most valuable substance in the universe of Dune?",
+   "options": [
+    "Spice (melange)",
+    "Unobtanium",
+    "Water",
+    "Kyber crystal"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Dune",
+   "text": "What do the Fremen call the giant sandworms?",
+   "options": [
+    "Shai-Hulud",
+    "Gom Jabbar",
+    "Sardaukar",
+    "Lisan al-Gaib"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Dune",
+   "text": "Which noble house does Paul belong to?",
+   "options": [
+    "House Corrino",
+    "House Ordos",
+    "House Harkonnen",
+    "House Atreides"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Dune",
+   "text": "What is Paul's Fremen name used by his followers?",
+   "options": [
+    "Stilgar",
+    "Muad'Dib",
+    "Shaddam",
+    "Feyd-Rautha"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Dune",
+   "text": "What is the name of the all-female order that Lady Jessica belongs to?",
+   "options": [
+    "Bene Gesserit",
+    "Spacing Guild",
+    "Fedaykin",
+    "Mentats"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Dune",
+   "text": "What is the Atreides home planet?",
+   "options": [
+    "Salusa Secundus",
+    "Arrakis",
+    "Giedi Prime",
+    "Caladan"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Dune",
+   "text": "Who is the villainous Baron of House Harkonnen?",
+   "options": [
+    "Leto Atreides",
+    "Piter De Vries",
+    "Glossu Rabban",
+    "Vladimir Harkonnen"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Dune",
+   "text": "Complete the litany: 'Fear is the ...'",
+   "options": [
+    "heart-breaker",
+    "death-bringer",
+    "soul-eater",
+    "mind-killer"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Dune",
+   "text": "What does a Fremen stillsuit do?",
+   "options": [
+    "Cools the wearer's blood",
+    "Recycles body moisture into drinking water",
+    "Lets you fly",
+    "Protects against sandworms"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Dune",
+   "text": "Who directed the 2021 film Dune?",
+   "options": [
+    "Ridley Scott",
+    "David Lynch",
+    "Denis Villeneuve",
+    "Christopher Nolan"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Dune",
+   "text": "Who plays Paul Atreides in the 2021 film?",
+   "options": [
+    "Austin Butler",
+    "Dave Bautista",
+    "Timothée Chalamet",
+    "Oscar Isaac"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Dune",
+   "text": "What is a Mentat in Dune?",
+   "options": [
+    "A spy-drone",
+    "A human computer",
+    "A priestess",
+    "A sandworm rider"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Dune",
+   "text": "Which Imperial elite soldiers serve the Padishah Emperor?",
+   "options": [
+    "Fedaykin",
+    "Guild Navigators",
+    "Mentats",
+    "Sardaukar"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Star Wars",
+   "text": "What is the name of Han Solo's ship?",
+   "options": [
+    "Millennium Falcon",
+    "Ghost",
+    "Tantive IV",
+    "Slave I"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Star Wars",
+   "text": "Who is Luke Skywalker's father?",
+   "options": [
+    "Emperor Palpatine",
+    "Obi-Wan Kenobi",
+    "Qui-Gon Jinn",
+    "Anakin Skywalker"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Star Wars",
+   "text": "On which planet did Luke grow up?",
+   "options": [
+    "Hoth",
+    "Endor",
+    "Naboo",
+    "Tatooine"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Star Wars",
+   "text": "What colour is Mace Windu's lightsaber?",
+   "options": [
+    "Green",
+    "Yellow",
+    "Blue",
+    "Purple"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Star Wars",
+   "text": "What species is Chewbacca?",
+   "options": [
+    "Jawa",
+    "Wookiee",
+    "Hutt",
+    "Ewok"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Star Wars",
+   "text": "In which year was the original Star Wars film released?",
+   "options": [
+    "1980",
+    "1975",
+    "1977",
+    "1983"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Star Wars",
+   "text": "What is the name of Jabba's species?",
+   "options": [
+    "Hutt",
+    "Rodian",
+    "Gungan",
+    "Twi'lek"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Star Wars",
+   "text": "What is the Mandalorian's real name?",
+   "options": [
+    "Boba Fett",
+    "Din Djarin",
+    "Jango Fett",
+    "Cad Bane"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Star Wars",
+   "text": "What is the baby Yoda character called?",
+   "options": [
+    "Grogu",
+    "Yaddle",
+    "Kanan",
+    "Ahsoka"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Star Wars",
+   "text": "Which planet is destroyed by the Death Star in A New Hope?",
+   "options": [
+    "Tatooine",
+    "Alderaan",
+    "Hoth",
+    "Yavin 4"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Star Wars",
+   "text": "Which two droids accompany Luke from the start of A New Hope?",
+   "options": [
+    "K-2SO and C-3PO",
+    "IG-88 and R5-D4",
+    "R2-D2 and C-3PO",
+    "BB-8 and R2-D2"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Star Wars",
+   "text": "What is Emperor Palpatine's Sith name?",
+   "options": [
+    "Darth Maul",
+    "Darth Plagueis",
+    "Darth Sidious",
+    "Darth Tyranus"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Star Wars",
+   "text": "What is the capital planet of the Galactic Republic?",
+   "options": [
+    "Mustafar",
+    "Coruscant",
+    "Corellia",
+    "Kamino"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Star Wars",
+   "text": "Who directed The Empire Strikes Back?",
+   "options": [
+    "Richard Marquand",
+    "J.J. Abrams",
+    "George Lucas",
+    "Irvin Kershner"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Star Wars",
+   "text": "Which ice planet hosts the Rebel base in The Empire Strikes Back?",
+   "options": [
+    "Hoth",
+    "Jakku",
+    "Dagobah",
+    "Endor"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Cars",
+   "text": "Which carmaker has a prancing horse as its logo?",
+   "options": [
+    "Lamborghini",
+    "Porsche",
+    "Maserati",
+    "Ferrari"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Cars",
+   "text": "Which carmaker's logo is four interlocking rings?",
+   "options": [
+    "Olympic Motors",
+    "Audi",
+    "Subaru",
+    "Citroën"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Cars",
+   "text": "Which carmaker has a raging bull as its logo?",
+   "options": [
+    "Dodge",
+    "Lamborghini",
+    "Ferrari",
+    "Seat"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Cars",
+   "text": "Which company makes the 911?",
+   "options": [
+    "Porsche",
+    "BMW",
+    "Audi",
+    "Mercedes-Benz"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Cars",
+   "text": "In which country is Volvo from?",
+   "options": [
+    "Finland",
+    "Norway",
+    "Sweden",
+    "Germany"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "Which car did Henry Ford famously mass-produce from 1908?",
+   "options": [
+    "Mustang",
+    "Beetle",
+    "Model T",
+    "Cortina"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "What engine layout does the Bugatti Veyron's engine have?",
+   "options": [
+    "V8",
+    "Inline-6",
+    "W16",
+    "V12"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "Which Italian carmaker uses a trident as its logo?",
+   "options": [
+    "Maserati",
+    "Lancia",
+    "Alfa Romeo",
+    "Fiat"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Cars",
+   "text": "Which Japanese company makes the MX-5 roadster?",
+   "options": [
+    "Mazda",
+    "Honda",
+    "Nissan",
+    "Toyota"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Cars",
+   "text": "Which company made the DeLorean DMC-12 from Back to the Future?",
+   "options": [
+    "DeLorean Motor Company",
+    "General Motors",
+    "Ford",
+    "Tesla"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Cars",
+   "text": "In which country is the 24 Hours of Le Mans held?",
+   "options": [
+    "Germany",
+    "Belgium",
+    "France",
+    "Italy"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "What is Rolls-Royce's famous bonnet mascot called?",
+   "options": [
+    "Golden Arrow",
+    "Silver Ghost",
+    "Flying Lady of Mayfair",
+    "Spirit of Ecstasy"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Cars",
+   "text": "Which German company originally built the Beetle?",
+   "options": [
+    "Mercedes-Benz",
+    "Volkswagen",
+    "BMW",
+    "Opel"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Cars",
+   "text": "Which company makes the Mini today?",
+   "options": [
+    "Fiat",
+    "Ford",
+    "Rover",
+    "BMW"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Cars",
+   "text": "Which carmaker's logo is a three-pointed star in a circle?",
+   "options": [
+    "Peugeot",
+    "Opel",
+    "Mitsubishi",
+    "Mercedes-Benz"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Cars",
+   "text": "In which country is the carmaker Škoda from?",
+   "options": [
+    "Slovakia",
+    "Hungary",
+    "Poland",
+    "Czech Republic"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which country won the Euro 2024 football tournament?",
+   "options": [
+    "Germany",
+    "Spain",
+    "France",
+    "England"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which country won Euro 2020 (played in 2021)?",
+   "options": [
+    "Spain",
+    "England",
+    "Italy",
+    "Belgium"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which country hosted the 2024 Summer Olympics?",
+   "options": [
+    "Italy",
+    "France",
+    "Germany",
+    "Spain"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which club plays its home games at Anfield?",
+   "options": [
+    "Arsenal",
+    "Manchester United",
+    "Liverpool",
+    "Everton"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which club plays at the Santiago Bernabéu?",
+   "options": [
+    "Real Madrid",
+    "FC Barcelona",
+    "Sevilla",
+    "Atlético Madrid"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which stadium is home to Bayern Munich?",
+   "options": [
+    "Signal Iduna Park",
+    "Allianz Arena",
+    "Olympiastadion",
+    "Veltins-Arena"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which club has won the most European Cup / Champions League titles?",
+   "options": [
+    "Real Madrid",
+    "Bayern Munich",
+    "Liverpool",
+    "AC Milan"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which team went unbeaten to win the 2023–24 Bundesliga?",
+   "options": [
+    "Bayer Leverkusen",
+    "Bayern Munich",
+    "RB Leipzig",
+    "Borussia Dortmund"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which country has won the most Winter Olympic gold medals overall?",
+   "options": [
+    "Germany",
+    "Norway",
+    "Austria",
+    "Switzerland"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "European Sports",
+   "text": "Where does the Tour de France traditionally finish?",
+   "options": [
+    "Paris (Champs-Élysées)",
+    "Marseille",
+    "Lyon",
+    "Nice"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which of these countries does NOT compete in the Six Nations?",
+   "options": [
+    "Italy",
+    "Spain",
+    "Wales",
+    "Scotland"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which tennis tournament is played at the All England Club?",
+   "options": [
+    "The US Open",
+    "Wimbledon",
+    "Queen's Club",
+    "Roland Garros"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which Spanish tennis legend has won the most French Open titles?",
+   "options": [
+    "Rafael Nadal",
+    "David Ferrer",
+    "Carlos Alcaraz",
+    "Roger Federer"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which country won the 2018 FIFA World Cup?",
+   "options": [
+    "Croatia",
+    "France",
+    "England",
+    "Belgium"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which stadium is home to Manchester United?",
+   "options": [
+    "Etihad Stadium",
+    "Old Trafford",
+    "Stamford Bridge",
+    "St James' Park"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "European Sports",
+   "text": "Which Dutch club is based in Amsterdam?",
+   "options": [
+    "AZ",
+    "Ajax",
+    "PSV",
+    "Feyenoord"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "European Sports",
+   "text": "In which principality is a famous Formula 1 street race held?",
+   "options": [
+    "San Marino",
+    "Monaco",
+    "Andorra",
+    "Liechtenstein"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "History",
+   "text": "In which year did the Berlin Wall fall?",
+   "options": [
+    "1979",
+    "1989",
+    "1985",
+    "1991"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "History",
+   "text": "Who was the first Roman emperor?",
+   "options": [
+    "Julius Caesar",
+    "Constantine",
+    "Nero",
+    "Augustus"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "History",
+   "text": "Which battle took place in 1066?",
+   "options": [
+    "Battle of Hastings",
+    "Battle of Waterloo",
+    "Battle of Agincourt",
+    "Battle of Bosworth"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "History",
+   "text": "In which year did the French Revolution begin?",
+   "options": [
+    "1815",
+    "1776",
+    "1789",
+    "1804"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "History",
+   "text": "Who painted the ceiling of the Sistine Chapel?",
+   "options": [
+    "Botticelli",
+    "Leonardo da Vinci",
+    "Michelangelo",
+    "Raphael"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "History",
+   "text": "In which year did World War II end in Europe?",
+   "options": [
+    "1939",
+    "1944",
+    "1945",
+    "1946"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "History",
+   "text": "Where was Napoleon finally defeated in 1815?",
+   "options": [
+    "Trafalgar",
+    "Borodino",
+    "Austerlitz",
+    "Waterloo"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "History",
+   "text": "In which year was the Magna Carta sealed?",
+   "options": [
+    "1315",
+    "1415",
+    "1066",
+    "1215"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "History",
+   "text": "In which year did humans first land on the Moon?",
+   "options": [
+    "1972",
+    "1961",
+    "1969",
+    "1965"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "History",
+   "text": "Which ship sank in 1912 after hitting an iceberg?",
+   "options": [
+    "Bismarck",
+    "Lusitania",
+    "Britannic",
+    "Titanic"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "History",
+   "text": "Who was British Prime Minister for most of World War II?",
+   "options": [
+    "Clement Attlee",
+    "Winston Churchill",
+    "Anthony Eden",
+    "Neville Chamberlain"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "History",
+   "text": "Which Roman emperor built a wall across northern Britain?",
+   "options": [
+    "Hadrian",
+    "Claudius",
+    "Nero",
+    "Trajan"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "History",
+   "text": "Who introduced movable-type printing to Europe in the 1400s?",
+   "options": [
+    "Leonardo da Vinci",
+    "William Caxton",
+    "Johannes Gutenberg",
+    "Martin Luther"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "History",
+   "text": "How many wives did Henry VIII have?",
+   "options": [
+    "5",
+    "4",
+    "8",
+    "6"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "History",
+   "text": "Whose tomb did Howard Carter discover in 1922?",
+   "options": [
+    "Tutankhamun",
+    "Khufu",
+    "Cleopatra",
+    "Ramses II"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "History",
+   "text": "In which year did the Christmas Truce take place in World War I?",
+   "options": [
+    "1916",
+    "1918",
+    "1912",
+    "1914"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Geography",
+   "text": "What is the capital of Australia?",
+   "options": [
+    "Melbourne",
+    "Canberra",
+    "Perth",
+    "Sydney"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Geography",
+   "text": "What is the largest country in the world by area?",
+   "options": [
+    "Canada",
+    "Russia",
+    "China",
+    "USA"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Geography",
+   "text": "What is the smallest country in the world?",
+   "options": [
+    "Vatican City",
+    "San Marino",
+    "Liechtenstein",
+    "Monaco"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Geography",
+   "text": "What is the capital of Canada?",
+   "options": [
+    "Ottawa",
+    "Toronto",
+    "Vancouver",
+    "Montreal"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Geography",
+   "text": "Which is the largest ocean on Earth?",
+   "options": [
+    "Indian Ocean",
+    "Arctic Ocean",
+    "Pacific Ocean",
+    "Atlantic Ocean"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Geography",
+   "text": "Which river flows through Paris?",
+   "options": [
+    "The Rhine",
+    "The Loire",
+    "The Seine",
+    "The Thames"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Geography",
+   "text": "What is the capital of Turkey?",
+   "options": [
+    "Ankara",
+    "Antalya",
+    "Izmir",
+    "Istanbul"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Geography",
+   "text": "What is the largest hot desert in the world?",
+   "options": [
+    "The Arabian Desert",
+    "The Sahara",
+    "The Kalahari",
+    "The Gobi"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Geography",
+   "text": "What is the capital of Switzerland?",
+   "options": [
+    "Zürich",
+    "Bern",
+    "Geneva",
+    "Basel"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Geography",
+   "text": "In which country is Mount Kilimanjaro?",
+   "options": [
+    "Ethiopia",
+    "Uganda",
+    "Tanzania",
+    "Kenya"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Geography",
+   "text": "What is the capital of Portugal?",
+   "options": [
+    "Porto",
+    "Faro",
+    "Lisbon",
+    "Madrid"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Geography",
+   "text": "What is the capital of Brazil?",
+   "options": [
+    "Brasília",
+    "Rio de Janeiro",
+    "São Paulo",
+    "Salvador"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Geography",
+   "text": "Which strait separates Spain from Morocco?",
+   "options": [
+    "Strait of Dover",
+    "Strait of Hormuz",
+    "Bosphorus",
+    "Strait of Gibraltar"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Geography",
+   "text": "Which is the deepest lake in the world?",
+   "options": [
+    "Lake Baikal",
+    "Lake Superior",
+    "Lake Geneva",
+    "Lake Victoria"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Geography",
+   "text": "Which river is the longest in Africa?",
+   "options": [
+    "The Nile",
+    "The Niger",
+    "The Congo",
+    "The Zambezi"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Geography",
+   "text": "Which country has the most inhabitants (as of 2024)?",
+   "options": [
+    "India",
+    "China",
+    "USA",
+    "Indonesia"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Christmas",
+   "text": "Which country started the tradition of the decorated Christmas tree?",
+   "options": [
+    "England",
+    "Sweden",
+    "USA",
+    "Germany"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Christmas",
+   "text": "Who wrote A Christmas Carol?",
+   "options": [
+    "Charles Dickens",
+    "Lewis Carroll",
+    "Oscar Wilde",
+    "Jane Austen"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Christmas",
+   "text": "On the fifth day of Christmas, what did my true love give to me?",
+   "options": [
+    "Five gold rings",
+    "Five turtle doves",
+    "Five French hens",
+    "Five calling birds"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Christmas",
+   "text": "Which plant do people traditionally kiss under at Christmas?",
+   "options": [
+    "Holly",
+    "Poinsettia",
+    "Mistletoe",
+    "Ivy"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Christmas",
+   "text": "In Japan, which fast-food chain is a popular Christmas meal?",
+   "options": [
+    "McDonald's",
+    "Subway",
+    "KFC",
+    "Burger King"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Christmas",
+   "text": "Who composed the ballet The Nutcracker?",
+   "options": [
+    "Tchaikovsky",
+    "Beethoven",
+    "Mozart",
+    "Stravinsky"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Christmas",
+   "text": "Who wrote How the Grinch Stole Christmas?",
+   "options": [
+    "Roald Dahl",
+    "Maurice Sendak",
+    "Shel Silverstein",
+    "Dr. Seuss"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Christmas",
+   "text": "Which singer had the 1994 hit 'All I Want for Christmas Is You'?",
+   "options": [
+    "Celine Dion",
+    "Whitney Houston",
+    "Mariah Carey",
+    "Madonna"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Christmas",
+   "text": "Who plays Buddy in the film Elf?",
+   "options": [
+    "Jim Carrey",
+    "Steve Carell",
+    "Adam Sandler",
+    "Will Ferrell"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Christmas",
+   "text": "Who played Kevin in the film Home Alone?",
+   "options": [
+    "Elijah Wood",
+    "Macaulay Culkin",
+    "Haley Joel Osment",
+    "Jonathan Taylor Thomas"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Christmas",
+   "text": "Which Mexican plant is the traditional red Christmas flower?",
+   "options": [
+    "Poinsettia",
+    "Hibiscus",
+    "Christmas cactus",
+    "Amaryllis"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Christmas",
+   "text": "Saint Nicholas, the origin of Santa Claus, lived in which modern-day country?",
+   "options": [
+    "Turkey",
+    "Greece",
+    "Finland",
+    "Germany"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Christmas",
+   "text": "Which band released 'Last Christmas' in 1984?",
+   "options": [
+    "Duran Duran",
+    "Culture Club",
+    "Spandau Ballet",
+    "Wham!"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What is the chemical symbol for gold?",
+   "options": [
+    "Ag",
+    "Au",
+    "Gd",
+    "Go"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Which planet is closest to the Sun?",
+   "options": [
+    "Mercury",
+    "Venus",
+    "Earth",
+    "Mars"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "How many bones does an adult human have?",
+   "options": [
+    "256",
+    "206",
+    "186",
+    "212"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Who painted the Mona Lisa?",
+   "options": [
+    "Leonardo da Vinci",
+    "Van Gogh",
+    "Raphael",
+    "Michelangelo"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What is the largest mammal on Earth?",
+   "options": [
+    "Giraffe",
+    "Blue whale",
+    "African elephant",
+    "Sperm whale"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What is the fastest land animal?",
+   "options": [
+    "Pronghorn",
+    "Greyhound",
+    "Lion",
+    "Cheetah"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Which band recorded the album Abbey Road?",
+   "options": [
+    "Led Zeppelin",
+    "The Beatles",
+    "The Rolling Stones",
+    "Pink Floyd"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Who directed the 1975 film Jaws?",
+   "options": [
+    "Steven Spielberg",
+    "Martin Scorsese",
+    "Francis Ford Coppola",
+    "George Lucas"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What is the main ingredient of guacamole?",
+   "options": [
+    "Tomato",
+    "Lime",
+    "Cucumber",
+    "Avocado"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "How many keys does a standard piano have?",
+   "options": [
+    "88",
+    "76",
+    "92",
+    "100"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Which gas do plants absorb from the air for photosynthesis?",
+   "options": [
+    "Nitrogen",
+    "Oxygen",
+    "Carbon dioxide",
+    "Hydrogen"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What is the currency of Japan?",
+   "options": [
+    "Ringgit",
+    "Yen",
+    "Won",
+    "Yuan"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Which animal is Pumbaa in The Lion King?",
+   "options": [
+    "A meerkat",
+    "A warthog",
+    "A baboon",
+    "A hyena"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "In which country did sushi originate?",
+   "options": [
+    "Japan",
+    "Korea",
+    "China",
+    "Thailand"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "How many strings does a standard violin have?",
+   "options": [
+    "6",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "In which fast food chain can you order a Jamocha Shake?",
+   "options": [
+    "Wendy's",
+    "McDonald's",
+    "Arby's",
+    "Burger King"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "The Flag of the European Union has how many stars on it?",
+   "options": [
+    "10",
+    "14",
+    "16",
+    "12"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "In Half-Life, what is the name of the alien that attaches to heads?",
+   "options": [
+    "Bullsquid",
+    "Headcrab",
+    "Facehugger",
+    "Vortigaunt"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Which of the following nations was NOT a belligerent in World War I?",
+   "options": [
+    "Romania",
+    "Greece",
+    "Denmark",
+    "Portugal"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Which mountain has the highest peak in Africa?",
+   "options": [
+    "Mount Stanley, DR Congo/Uganda",
+    "Mount Kilimanjaro, Tanzania",
+    "Mount Kenya, Kenya",
+    "Mount Speke, Uganda"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "The Canadian $1 coin is colloquially known as a what?",
+   "options": [
+    "Foolie",
+    "Moodie",
+    "Loonie",
+    "Boolie"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What is the French word for \"hat\"?",
+   "options": [
+    "Bonnet",
+    " Casque",
+    " Écharpe",
+    "Chapeau"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Out of these four buildings, which one is the tallest, with a height of 1,250 ft (381 m)?",
+   "options": [
+    "Gevora Hotal, United Arab Emirates",
+    "Empire State Building, United States",
+    "Federation Tower, Russia",
+    "Bank of China Tower, Hong Kong"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Which of the following blood component forms a plug at the site of injuries?",
+   "options": [
+    "Red blood cells",
+    "White blood cells",
+    "Platelets",
+    "Blood plasma"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What company owns Outlook?",
+   "options": [
+    "Google",
+    "Yahoo",
+    "Apple",
+    "Microsoft"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What is the name of NASA’s most famous space telescope?",
+   "options": [
+    "Millenium Falcon",
+    "Hubble Space Telescope",
+    "Big Eye",
+    "Death Star"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What planet is not named after a Greek or Roman god?",
+   "options": [
+    "Mercury",
+    "Jupiter",
+    "Mars",
+    "Earth"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "In blood typing, the (+) and (-) marker after an A, B, AB, or O is called Rh factor. Which of the following is the source of its discovery?",
+   "options": [
+    "Rhizomes",
+    "Red-Haired People",
+    "Rhesus Monkeys",
+    "Rheumatism Patients"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "In which cardinal direction does the Sun rise from?",
+   "options": [
+    "West",
+    "South",
+    "East",
+    "North"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What is the real name of viral internet meme Grumpy Cat?",
+   "options": [
+    "Lil Bub",
+    "Colonel Meow",
+    "Maru",
+    "Tardar Sauce"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What are the three starter Pokemon available in Pokemon Black and White?",
+   "options": [
+    "Snivy, Tepig, Oshawott",
+    "Snivy, Fennekin, Froakie",
+    "Chespin, Tepig, Froakie",
+    "Chespin, Fennekin, Oshawott"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What is the currency of India and Pakistan as well as a few other Asian countries?",
+   "options": [
+    "Rupee",
+    "Dinar",
+    "Riyal",
+    "Peso"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What geometric shape is generally used for stop signs?",
+   "options": [
+    "Triangle",
+    "Octagon",
+    "Hexagon",
+    "Circle"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "On average, Americans consume 100 pounds of what per second?",
+   "options": [
+    "Cocaine",
+    "Chocolate",
+    "Donuts",
+    "Potatoes"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Which of these American singers and songwriters won a Nobel Prize in Literature?",
+   "options": [
+    "Alice Cooper",
+    "Buddy Holly",
+    "Johnny Cash",
+    "Bob Dylan"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Amsterdam Centraal station is twinned with what station?",
+   "options": [
+    "London Liverpool Street",
+    "Paris Gare du Nord",
+    "Frankfurt (Main) Hauptbahnhof",
+    "Brussels Midi"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What do the letters in the GMT time zone stand for?",
+   "options": [
+    "Global Meridian Time",
+    "Greenwich Mean Time",
+    "Glasgow Man Time",
+    "General Median Time"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What is H2O?",
+   "options": [
+    "None",
+    "Oxygen",
+    "Hydrogen",
+    "Water"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What is Tasmania?",
+   "options": [
+    "A Psychological Disorder",
+    "An Australian State",
+    "The Name of a Warner Brothers Cartoon Character",
+    "A flavor of Ben and Jerry's ice-cream"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Only 9% of US Households owned a television in ",
+   "options": [
+    "1913",
+    "1950",
+    "1965",
+    "1969"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What step in cellular respiration forms ATP?",
+   "options": [
+    "Calvin Cycle",
+    "Glycolysis",
+    "Pyruvate Oxidation",
+    "Oxidative Phosphorylation"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What was the soft drink Pepsi originally introduced as?",
+   "options": [
+    "Brad's Drink",
+    "Pepsin Pop",
+    "Pepsin Syrup",
+    "Carolina Cola"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What is the full title of the Prime Minister of the UK?",
+   "options": [
+    "First Lord of the Treasury",
+    "Duke of Cambridge",
+    "Her Majesty's Loyal Opposition",
+    "Manager of the Crown Estate"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Which country, not including Japan, has the most people of Japanese descent?",
+   "options": [
+    "South Korea",
+    "China",
+    "United States of America",
+    "Brazil"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "When was the Playstation 3 released?",
+   "options": [
+    "January 8, 2007",
+    "November 11, 2006",
+    "December 25, 2007",
+    "July 16, 2006"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Which slogan did the fast food company, McDonald's, use before their \"I'm Lovin' It\" slogan?",
+   "options": [
+    "Making People Happy Through Food",
+    "Why Pay More!?",
+    "Have It Your Way",
+    "We Love to See You Smile"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "How many fingers does a single human hand have?",
+   "options": [
+    "Four",
+    "Ten",
+    "Five",
+    "Eight"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "In the video-game franchise Kingdom Hearts, the main protagonist, carries a weapon with what shape?",
+   "options": [
+    "Cellphone",
+    "Sword",
+    "Key",
+    "Pen"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "Where did the pineapple plant originate?",
+   "options": [
+    "Hawaii",
+    "Asia",
+    "South America",
+    "Europe"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "When one is \"envious\", they are said to be what color?",
+   "options": [
+    "Red",
+    "Blue",
+    "Green",
+    "Yellow"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "General Knowledge",
+   "text": "What technology is named after a tenth-century ruler of Denmark and Norway?",
+   "options": [
+    "Wi-Fi",
+    "Internet",
+    "Bluetooth",
+    "GPS"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which director directed the movie \"Pan's Labyrinth\"?",
+   "options": [
+    "Guillermo Del Toro",
+    "Alejandro González Iñárritu",
+    "Alfonso Cuarón",
+    " Alejandro Jodorowsky"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Who plays Jack Burton in the movie \"Big Trouble in Little China?\"",
+   "options": [
+    "John Cusack",
+    "Patrick Swayze",
+    "Harrison Ford",
+    "Kurt Russell"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What is Lilo's last name from Lilo and Stitch?",
+   "options": [
+    "Pelekai",
+    "Anoaʻi",
+    "Kealoha",
+    "Kuʻulei"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In Back to the Future Part II, Marty and Dr. Emmett Brown go to which future date?",
+   "options": [
+    "October 21, 2015",
+    "July 20, 2015",
+    "January 25, 2015",
+    "August 28, 2015"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What is the make and model of the tour vehicles in \"Jurassic Park\" (1993)?",
+   "options": [
+    "1992 Ford Explorer XLT",
+    "1992 Jeep Wrangler YJ Sahar",
+    "1992 Toyota Land Cruiser",
+    "Mercedes M-Class"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which stand-up comedian voiced the talking parrot \"Iago\" in Disney's 1992 adaptation of Aladdin?",
+   "options": [
+    "Jonathan Freeman",
+    "Pauly Shore",
+    "Gilbert Gottfried",
+    "Robin Williams"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which actor auditioned for the role of Luke Skywalker?",
+   "options": [
+    "James Remar",
+    "Laurence Fishburne",
+    "Kurt Russell",
+    "Christopher Lambert"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What is the birth name of Michael Keaton?",
+   "options": [
+    "Michael Richards",
+    "Michael Kane",
+    "Michael Douglas",
+    "Michael Fox"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What mutated animals act as monsters in the movie 'Night of the Lepus'?",
+   "options": [
+    "Rabbits",
+    "Rats",
+    "Bats",
+    "Dogs"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?",
+   "options": [
+    "Jones",
+    "Friday",
+    "Billy",
+    "Wilson"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What was the name of the protagonist in the movie Commando (1985)?",
+   "options": [
+    "John Matrix",
+    "Ben Richards",
+    "Harry Tasker",
+    "Douglas Quaid"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "How much money did the 2019 Marvel movie \"Avengers: Endgame\" gross for it's record-breaking worldwide opening weekend?",
+   "options": [
+    "392 million USD",
+    "1.2 billion USD",
+    "456 million USD",
+    "640 million USD"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which of these actors does NOT appear in the 1998 movie \"Saving Private Ryan\"?",
+   "options": [
+    "Ralph Fiennes",
+    "Tom Hanks",
+    "Vin Diesel",
+    "Matt Damon"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What year did the James Cameron film \"Titanic\" come out in theaters?",
+   "options": [
+    "1997",
+    "1998",
+    "1996",
+    "1999"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which one of these action movies are shot entirely in one take?",
+   "options": [
+    "Léon: The Professional",
+    "The Bourne Legacy",
+    "Ip Man 2",
+    "Victoria"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which of these films is NOT set in Los Angeles?",
+   "options": [
+    "Blade Runner",
+    "The Terminator",
+    "Predator 2",
+    "RoboCop"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which of the following actors has only been in a Quentin Tarantino directed film once?",
+   "options": [
+    "Harvey Keitel",
+    "John Travolta",
+    "Samuel L. Jackson",
+    "Christoph Waltz"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In Finding Nemo, what was the name of Nemo's mom?",
+   "options": [
+    "Pearl",
+    "Shelly",
+    "Sandy",
+    "Coral"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What is the birth name of Michael Caine?",
+   "options": [
+    "Morris Coleman",
+    "Carl Myers",
+    "Martin Michaels",
+    "Maurice Micklewhite"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Who directed Marvel's Avengers Endgame?",
+   "options": [
+    "Josh Whedon",
+    "Kevin Feige",
+    "Zack Synder",
+    "The Russo Brothers"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Who was the director of \"Scott Pilgrim vs. the World (2010)\"?",
+   "options": [
+    "Chris Miller",
+    "Phil Lord",
+    "Seth Rogan",
+    "Edgar Wright"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Who plays the character of Po in the Kung Fu Panda movies?",
+   "options": [
+    "Jack Black",
+    "Jim Petersson",
+    "McConahey Ramses",
+    "Mirana Jonnes"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In the Lord of the Rings: The Two Towers, where are the party of orcs taking the hobbits?",
+   "options": [
+    "Isengard",
+    "Rivendell",
+    "Moria",
+    "Mordor"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Ed Koch, the Mayor of New York in 1984, played himself in which Muppets movie?",
+   "options": [
+    "The Great Muppet Caper",
+    "The Muppet Christmas Carol",
+    "The Muppets Take Manhattan",
+    "The Muppet Movie"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Who plays Alice in the Resident Evil movies?",
+   "options": [
+    "Milla Jovovich",
+    "Milla Johnson",
+    "Madison Derpe",
+    "Kim Demp"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In Avengers: Infinity War, the Reality Stone (aka the Aether) was kept under safe possession by who?",
+   "options": [
+    "The Grandmaster",
+    "The Collector",
+    "Doctor Strange",
+    "Scarlet Witch"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which animated movie was first to feature a celebrity as a voice actor?",
+   "options": [
+    "James and the Giant Peach",
+    "The Hunchback of Notre Dame",
+    "Aladdin",
+    "Toy Story"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Johnny Depp made his big-screen acting debut in which film?",
+   "options": [
+    "Friday the 13th",
+    "A Nightmare on Elm Street",
+    "My Bloody Valentine",
+    "Halloween"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "The Queen song `A Kind Of Magic` is featured in which 1986 film?",
+   "options": [
+    "Labyrinth",
+    "Flash Gordon",
+    "Howard the Duck",
+    "Highlander"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In the movie “The Iron Giant,” this character is the protagonist.",
+   "options": [
+    "Annie Hughes",
+    "Hogarth Hughes",
+    "Dean McCoppin",
+    "Kent Mansley"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "About how much money did it cost for Tommy Wiseau to make his masterpiece \"The Room\" (2003)?",
+   "options": [
+    "$20,000",
+    "$6 Million",
+    "$10 Million",
+    "$1 Million"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "This movie contains the quote, \"I love the smell of napalm in the morning!\"",
+   "options": [
+    "Apocalypse Now",
+    "Platoon",
+    "Full Metal Jacket",
+    "The Deer Hunter"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In \"ALF\", what was ALF's real name?",
+   "options": [
+    "Gordon Foster",
+    "Gordon Shumway",
+    "Gordon von Gam",
+    "Gordon Milipp"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Who is the main protagonist in, the 1985 film, Back to the Future?",
+   "options": [
+    "Emmett \"Doc\" Brown",
+    "Marty McFly",
+    "George McFly",
+    "Biff Tannen"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which of the following James Bond villains is not affiliated with the SPECTRE organization?",
+   "options": [
+    "Rosa Klebb",
+    "Emilio Largo",
+    "Auric Goldfinger",
+    "Dr. Julius No"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "For the film \"Raiders of The Lost Ark\", what was Harrison Ford sick with during the filming of the Cairo chase?",
+   "options": [
+    "Constipation",
+    "Acid Reflux ",
+    "Dysentery",
+    "Anemia"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What film did James Cameron's Avatar dethrone as the highest-grossing film ever?",
+   "options": [
+    "Star Wars",
+    "Titanic",
+    "Jaws",
+    "Gone with the Wind"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What does TIE stand for in reference to the TIE Fighter in \"Star Wars\"?",
+   "options": [
+    "Twin Inception Engine",
+    "Twin Intercepter Engine",
+    "Twin Iron Engine",
+    "Twin Ion Engine"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What character in the Winnie the Pooh films was added by Disney and does not appear in the original books?",
+   "options": [
+    "Rabbit",
+    "Tigger",
+    "Gopher",
+    "Heffalumps"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In \"Jurassic World\", which company purchases InGen and creates Jurassic World?",
+   "options": [
+    "Masrani Global Corporation ",
+    "Biology Synthetics Technologies",
+    "International Genetics Incorporated",
+    "International Genetic Technologies"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In the 2002 film \"Kung Pow! Enter the Fist\", Master Pain changes his name to what?",
+   "options": [
+    "Sally",
+    "Kitty",
+    "Betty",
+    "Amy"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which movie includes a giant bunny-like spirit who has magic powers including growing trees?",
+   "options": [
+    "Rise of the Guardians",
+    "Hop",
+    "Alice in Wonderland",
+    "My Neighbor Totoro"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In which African country was the 2006 film 'Blood Diamond' mostly set in?",
+   "options": [
+    "Burkina Faso",
+    "Sierra Leone",
+    "Central African Republic",
+    "Liberia"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which of the following was not one of \"The Magnificent Seven\"?",
+   "options": [
+    "Steve McQueen",
+    "Clint Eastwood",
+    "Charles Bronson",
+    "Robert Vaughn"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What was the name of Ross' pet monkey on \"Friends\"?",
+   "options": [
+    "Marcel",
+    "Jojo",
+    "George",
+    "Champ"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "When did the TV show Rick and Morty first air on Adult Swim?",
+   "options": [
+    "2014",
+    "2015",
+    "2016",
+    "2013"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In the Black Mirror episode \"Bandersnatch\", PAC-MAN stands for:",
+   "options": [
+    "Postgraduate Aplications Centre Man",
+    "Program And Control Man",
+    "Political Action Committee Man",
+    "Physics & Astronomy Classification Man"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Who was the first Big Brother US winner to win with a perfect game?",
+   "options": [
+    "Jordan Lloyd",
+    "Ian Terry",
+    "Dan Gheesling",
+    "Rachael Reilly"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "From what show is the character \"James Doakes\"? ",
+   "options": [
+    "The Walking Dead",
+    "Marvel's Daredevil",
+    "Dexter",
+    "Boardwalk Empire"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Cesar Romero played which iconic Batman villain from the 1960's TV show?",
+   "options": [
+    "The Riddler",
+    "The Joker",
+    "The Penguin",
+    "Mr. Freeze"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In Two and a Half Men, what is Alan Harper's son's name?",
+   "options": [
+    "James",
+    "Jeremy",
+    "Jake",
+    "John"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which Star Trek race advances itself through assimilation?",
+   "options": [
+    "Betazoid",
+    "Vulcan",
+    "Klingon",
+    "Borg"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Who played Agent Fox Mulder in the TV sci-fi drama \"The X-Files\"?",
+   "options": [
+    "David Duchovny",
+    "Mitch Pileggi",
+    "Robert Patrick",
+    "Gillian Anderson"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "When Donkey Kong died in the \"Donkey Kong Country\" episode \"It's a Wonderful Life\", who was his guardian angel?",
+   "options": [
+    "Kiddy Kong",
+    "King K. Rool",
+    "Eddie the Mean Old Yeti",
+    "Diddy Kong"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In the Sci-Fi television show Doctor Who, who plays the Tenth Doctor?",
+   "options": [
+    "William Hartnell",
+    "Peter Capaldi",
+    "Peter Davison",
+    "David Tennant"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What is the setting of the show \"Parks and Recreation\"?",
+   "options": [
+    "Pasadena, California",
+    "Pawnee, Indiana",
+    "London, England",
+    "Eagleton, Indiana"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which track by \"Massive Attack\" is used for the theme of \"House\"? ",
+   "options": [
+    "Angel",
+    "Black Milk",
+    "Teardrop",
+    "Protection"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which character does voice actress Tara Strong NOT voice?",
+   "options": [
+    "Timmy Turner",
+    "Bubbles (2016)",
+    "Harley Quinn",
+    "Twilight Sparkle"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Who was the star of the TV series \"24\"?",
+   "options": [
+    "Kiefer Sutherland",
+    "Rob Lowe",
+    "Kevin Bacon",
+    "Hugh Laurie"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which of the following won the first season of American Idol in 2002?",
+   "options": [
+    "Ruben Studdard",
+    "Chris Daughtry",
+    "Kelly Clarkson",
+    "Justin Guarini"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "How many seasons did the Sci-Fi television show \"Stargate Atlantis\" have?",
+   "options": [
+    "5",
+    "10",
+    "2",
+    "7"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What episode of \"Mr. Bean\" saw him trying to prevent people from seeing him naked?",
+   "options": [
+    "Back to School Mr. Bean",
+    "Mr. Bean in Room 426",
+    "The Trouble with Mr. Bean",
+    "Mr. Bean Goes to Town"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What was the name of the the first episode of Doctor Who to air in 1963?",
+   "options": [
+    "The Aztecs",
+    "The Edge of Destruction",
+    "The Daleks",
+    "An Unearthly Child"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What Nickelodeon game show featured a house on the set that the contestants would ransack to find hidden objects?",
+   "options": [
+    "Double Dare",
+    "Nickelodeon Guts",
+    "Nick Arcade",
+    "Finders Keepers"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In Naruto: Shippuden, which of the following elements is a \"Kekkei Tōta?\"",
+   "options": [
+    "Shadow Style",
+    "Particle Style",
+    "Ice Style",
+    "Any Doujutsu"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "How many seasons did \"Stargate SG-1\" have?",
+   "options": [
+    "12",
+    "7",
+    "3",
+    "10"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which of the following figures did NOT have a cameo on \"The Drew Carey Show\" (1995-2004)?",
+   "options": [
+    "Donald Trump",
+    "Daffy Duck",
+    "\"Weird Al\" Yankovic",
+    "Bill Cosby"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which British writer wrote for both Doctor Who and Sherlock?",
+   "options": [
+    "Russell T Davies",
+    "Toby Whithouse",
+    "Steven Moffatt",
+    "Phil Ford"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In the cartoon 'SpongeBob SquarePants', what did the acronym E.V.I.L stand for?",
+   "options": [
+    "Every Villain Is Limes",
+    "Every Villain Is Lemonade",
+    "Each Villain Is Lemonade",
+    "Every Villain Is Lemons"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In the television show \"Lazy Town\", who is the actor of Robbie Rotten?",
+   "options": [
+    "Magnús Scheving",
+    "Adam Sandler",
+    "Stephen Carl",
+    "Stefán Stefánsson"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Alan Reed is known for providing the voice of which character?",
+   "options": [
+    "Bugs Bunny",
+    "Fred Flintstone",
+    "G.I. Joe",
+    "Fangface"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "What NBC sitcom once saw two of its characters try to pitch NBC on a sitcom about nothing?",
+   "options": [
+    "Seinfeld",
+    "Friends",
+    "Frasier",
+    "Becker"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Who was the first ever actor to play \"The Doctor\" on \"Doctor Who\"?",
+   "options": [
+    "William Hartnell",
+    "Tom Baker",
+    "Peter Capaldi",
+    "David Tennant"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In the show \"Futurama\" what is Fry's full name?",
+   "options": [
+    "Fry Rodríguez",
+    "Philip J. Fry",
+    "Fry Philip",
+    "Fry J. Philip"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In Breaking Bad, the initials W.W. refer to which of the following?",
+   "options": [
+    "Willy Wonka",
+    "William Wolf",
+    "Walter White",
+    "Wally Walrus"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In which British seaside town was the BBC sitcom \"Fawlty Towers\" set?",
+   "options": [
+    "Bournemouth",
+    "Torquay",
+    "Blackpool",
+    "Great Yarmouth"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Who is the main character in the show \"Burn Notice\"?",
+   "options": [
+    "Fiona Glenanne",
+    "Michael Westen",
+    "Madeline Westen",
+    "Sam Axe"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In \"Breaking Bad,\" which main character was planned to be killed in Season 1 but wasn't because the show creator liked the actor?",
+   "options": [
+    "Jesse Pinkman",
+    "Hank Schrader",
+    "Gus Fring",
+    "Saul Goodman"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which movie served as the KTMA pilot episode for the show \"Mystery Science Theater 3000\"?",
+   "options": [
+    "The Crawling Eye",
+    "The Robot Vs. The Aztec Mummy",
+    "Plan 9 From Outer Space",
+    "The Green Slime"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Film & TV",
+   "text": "\"The A Team\" first aired in the USA and in the UK in what year?",
+   "options": [
+    "1985",
+    "1983",
+    "1987",
+    "1981"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In the show \"Dragonball Z\", what is the name of Cell's most powerful attack?",
+   "options": [
+    "Super Kamehameha",
+    "Cell Kamehameha",
+    "Solar Kamehameha",
+    "Android Kamehameha"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "In DuckTales, what is the name of the city where all the main characters live?",
+   "options": [
+    "Tailspin",
+    "Duckburg",
+    "Duckwing",
+    "Wingford"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Film & TV",
+   "text": "On the show \"Rick and Morty\", in episode \"Total Rickall\", who was a parasite?",
+   "options": [
+    "Summer Smith",
+    "Mr. Poopy Butthole",
+    "Pencilvester",
+    "Beth Smith"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Film & TV",
+   "text": "The first half-hour CGI cartoon, ReBoot, aired on which year?",
+   "options": [
+    "1994",
+    "1998",
+    "1993",
+    "1999"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Film & TV",
+   "text": "Which character was played by Dustin Diamond in the sitcom 'Saved by the Bell'?",
+   "options": [
+    "Screech",
+    "Mr. Belding",
+    "A.C. Slater",
+    "Zack"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Music",
+   "text": "Who wrote the musical composition, \"Rhapsody In Blue\"?",
+   "options": [
+    "Johnny Mandel",
+    "Irving Berlin",
+    "Duke Ellington",
+    "George Gershwin"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "May 16th of every year is known as __________ Day, named after a punk band prominent in the 1990s.",
+   "options": [
+    "Lit",
+    "Less Than Jake",
+    "Goldfinger",
+    "Lagwagon"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "Pearl Jam was originally named after which sports figure?",
+   "options": [
+    "Oil Can Boyd",
+    "Mookie Blaylock",
+    "Danger Fourpence",
+    "Blue Moon Odom"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Music",
+   "text": "How many strings are there on a cello?",
+   "options": [
+    "4",
+    "6",
+    "5",
+    "8"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Music",
+   "text": "From which country does the piano originate?",
+   "options": [
+    "Germany",
+    "Austria",
+    "France",
+    "Italy"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "What is the first track on Kanye West's 808s & Heartbreak?",
+   "options": [
+    "Street Lights",
+    "Welcome to Heartbreak",
+    "Heartless",
+    "Say You Will"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "Which one of these songs did the group \"Men At Work\" NOT make?",
+   "options": [
+    "Down Under",
+    "It's a Mistake",
+    "Safety Dance",
+    "Who Can It Be Now?"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Music",
+   "text": "Which English guitarist has the nickname \"Slowhand\"?",
+   "options": [
+    "Jimmy Page",
+    "Mark Knopfler",
+    "Eric Clapton",
+    "Jeff Beck"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Music",
+   "text": "Which Aerosmith album featured \"Walk This Way\"?",
+   "options": [
+    "Draw the Line",
+    "Toys in the Attic",
+    "Rocks",
+    "Get Your Wings"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Music",
+   "text": "Of which 90s boy band was Justin Timberlake a member?",
+   "options": [
+    "*NSYNC",
+    "Backstreet Boys",
+    "Westlife",
+    "Boyzone"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Music",
+   "text": "Who is the founder and leader of industrial rock band, 'Nine Inch Nails'?",
+   "options": [
+    "Robin Finck",
+    "Josh Homme",
+    "Marilyn Manson",
+    "Trent Reznor"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "Which one of these Pink Floyd albums were also a movie?",
+   "options": [
+    "Wish You Were Here",
+    "The Wall",
+    "Animals",
+    "The Dark Side of the Moon"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Music",
+   "text": "Which of these songs by artist Eminem contain the lyric \"Nice to meet you. Hi, my name is... I forgot my name!\"?",
+   "options": [
+    "Without Me",
+    "Square Dance",
+    "Rain Man",
+    "Kim"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Music",
+   "text": "What is the real name of American rapper Pitbull?",
+   "options": [
+    "Ramón Luis Ayala Rodríguez",
+    "Belcalis Marlenis Almánzar",
+    "Armando Christian Pérez",
+    "Benito Antonio Martinez Ocasio"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Music",
+   "text": "What album did The Lumineers release in 2016?",
+   "options": [
+    "The Lumineers",
+    "Tracks From The Attic",
+    "Winter",
+    "Cleopatra"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "In the song “The Ultimate Showdown of Ultimate Destiny,” who is the only one to survive the battle?",
+   "options": [
+    "Chuck Norris",
+    "Batman",
+    "Mr. Rogers",
+    "Godzilla"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Music",
+   "text": "Which of these is not an Ed Sheeran album?",
+   "options": [
+    "X",
+    "-",
+    "+",
+    "÷"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Music",
+   "text": "In what year was Avril Lavigne’s first studio album, “Let Go”, released?",
+   "options": [
+    "2001",
+    "2005",
+    "2004",
+    "2002"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "Which one of the following musical instruments is NOT a part of the Woodwind section?",
+   "options": [
+    "Oboe",
+    "Clarinet",
+    "Alto Saxophone",
+    "Trumpet"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "What was The Velvet Underground's first album called?",
+   "options": [
+    "Loaded",
+    "The Velvet Underground",
+    "White Light / White Heat",
+    "The Velvet Underground & Nico"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "The song \"Twin Size Mattress\" was written by which band?",
+   "options": [
+    "The Front Bottoms",
+    "Twenty One Pilots",
+    "The Smith Street Band",
+    "The Wonder Years"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Music",
+   "text": "Who is the frontman of the band 30 Seconds to Mars?",
+   "options": [
+    "Jared Leto",
+    "Matthew Bellamy",
+    "Mike Shinoda",
+    "Gerard Way"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Music",
+   "text": "\"Sleepyhead\" is the debut single from which Electronic band?",
+   "options": [
+    "Passion Pit",
+    "LadyTron",
+    "Kraftwerk",
+    "The Chemical Brothers"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Music",
+   "text": "A piccolo is a smaller version of what instrument?",
+   "options": [
+    "Harp",
+    "Violin",
+    "Trumpet",
+    "Flute"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "Who is the vocalist and frontman of rock band \"Guns N' Roses\"?",
+   "options": [
+    "Kurt Cobain",
+    "Slash",
+    "Bono",
+    "Axl Rose"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "Whose albums included \"Back in Black\" and \"Ballbreaker\"?",
+   "options": [
+    "Black Sabbath",
+    "Iron Maiden",
+    "AC/DC",
+    "Metallica"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Music",
+   "text": "Which one of these artists appears in the album Deltron 3030?",
+   "options": [
+    "CeeLo Green",
+    "Lamarr Kendrick",
+    "Danger Mouse",
+    "Dan the Automater"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "Which of the following guitarists recorded an album as a member of the Red Hot Chili Peppers?",
+   "options": [
+    "Dave Navarro",
+    "Tom Morello ",
+    "Billy Corgan",
+    "Ed O'Brien"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Music",
+   "text": "The band Muse released their first album, Showbiz, in what year?",
+   "options": [
+    "1998",
+    "1999",
+    "2001",
+    "2000"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Music",
+   "text": "Where does \"Gasolina\" rapper Daddy Yankee originate from?",
+   "options": [
+    "Mexico",
+    "Puerto Rico",
+    "Spain",
+    "Cuba"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Music",
+   "text": "Who is the lead singer of Silverchair?",
+   "options": [
+    "Daniel Johns",
+    "Chris Joannou",
+    "George Costanza",
+    "Ben Gillies"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Music",
+   "text": "Which artist released the 2012 single \"Harlem Shake\", which was used in numerous YouTube videos in 2013?",
+   "options": [
+    "RL Grime",
+    "NGHTMRE",
+    "Flosstradamus",
+    "Baauer"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "Which of these is the name of a song by Tears for Fears?",
+   "options": [
+    "Shriek",
+    "Scream",
+    "Yell",
+    "Shout"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "What was the name of singer Frank Ocean's second studio album, which was released on August 20, 2016?",
+   "options": [
+    "Brunette",
+    "Black",
+    "Blonde",
+    "Burgundy"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Music",
+   "text": "What 1970's American ballad referred to the 1959 plane crash as the \"the day the music died\"?",
+   "options": [
+    "Rock 'n' Roll Suicide",
+    "Kentucky Rain",
+    "I Will Always Love You",
+    "American Pie"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Music",
+   "text": "What song on ScHoolboy Q's album Black Face LP featured Kanye West?",
+   "options": [
+    "Neva CHange",
+    "THat Part",
+    "Blank Face",
+    "Big Body"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Music",
+   "text": "The co-creator of Gorillaz, Damon Albarn, is also the lead singer of what band?",
+   "options": [
+    "Queens of the Stone Age",
+    "Oasis",
+    "Blur",
+    "Radiohead"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Music",
+   "text": "Who performed the hit single 'Call Me' for the 1980 film 'American Gigolo'?",
+   "options": [
+    "Tina Turner",
+    "Janet Jackson",
+    "Blondie",
+    "Madonna"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Music",
+   "text": "Kanye West's \"Gold Digger\" featured which Oscar-winning actor?",
+   "options": [
+    "Dwayne Johnson",
+    "Alec Baldwin",
+    "Jamie Foxx",
+    " Bruce Willis"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Music",
+   "text": "Which musical group won the Brit Awards in 1985, with George Michael as a member?",
+   "options": [
+    "Wham!",
+    "Culture Club",
+    "Frankie Goes to Hollywood",
+    "U2"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Music",
+   "text": "Which former boy-band star released hit solo single \"Angels\" in 1997?",
+   "options": [
+    "Harry Styles",
+    "Gary Barlow",
+    "Robbie Williams",
+    "Justin Timberlake"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Music",
+   "text": "Typically, how many keys are on a piano?",
+   "options": [
+    "12",
+    "88",
+    "96",
+    "24"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "In Psychology, which need appears highest in the \"Maslow's hierarchy of needs\" pyramid?",
+   "options": [
+    "Physiological",
+    "Safety",
+    "Love",
+    "Esteem"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "What is the thin, outermost layer of the Earth?",
+   "options": [
+    "Outer Core",
+    "Mantle",
+    "Exosphere",
+    "Crust"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "Human cells typically have how many copies of each gene?",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "How many teeth does the average adult mouth have (except for wisdom teeth)?",
+   "options": [
+    "20",
+    "28",
+    "36",
+    "32"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "What is the speed of light in a vacuum?",
+   "options": [
+    "308,215,043 m/s",
+    "299,792,458 m/s",
+    "751,665,014,151 m/s",
+    "50,461 m/s"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "Which one of these scientists conducted the Gold Foil Experiment which concluded that atoms are mostly made of empty space?",
+   "options": [
+    "Archimedes",
+    "Joseph John Thomson",
+    "Ernest Rutherford",
+    "Niels Henrik David Bohr"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "What is the hottest planet in the solar system",
+   "options": [
+    "Jupiter",
+    "Venus",
+    "Mars",
+    "Mercury "
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "The human right lung has how many lobes?",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "Which Apollo mission was the first one to land on the Moon?",
+   "options": [
+    "Apollo 11",
+    "Apollo 9",
+    "Apollo 10",
+    "Apollo 13"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "How many planets make up our Solar System?",
+   "options": [
+    "9",
+    "8",
+    "6",
+    "7"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "Where did the dog breed \"Chihuahua\" originate?",
+   "options": [
+    "Russia",
+    "France",
+    "Spain",
+    "Mexico"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "How many degrees Fahrenheit is 100 degrees Celsius? ",
+   "options": [
+    "451",
+    "212",
+    "100",
+    "326"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "Which noble gas has the lowest atomic number?",
+   "options": [
+    "Krypton",
+    "Argon",
+    "Helium",
+    "Neon"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "Which of the following blood vessels carries deoxygenated blood?",
+   "options": [
+    "Aorta",
+    "Pulmonary Vein",
+    "Coronary Artery",
+    "Pulmonary Artery"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "The medical term for the belly button is which of the following?",
+   "options": [
+    "Paxillus",
+    "Nares",
+    "Nevus",
+    "Umbilicus"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": " What is the chemical symbol for Helium?",
+   "options": [
+    "H",
+    "Hs",
+    "Hg",
+    "He"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "Gannymede is the largest moon of which planet?",
+   "options": [
+    "Jupiter",
+    "Neptune",
+    "Mars",
+    "Uranus"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "What causes Lyme disease?",
+   "options": [
+    "A parasitic worm",
+    "An amoeba",
+    "A virus",
+    "A bacteria"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "What is the primary addictive substance found in tobacco?",
+   "options": [
+    "Cathinone",
+    "Glaucine",
+    "Ephedrine",
+    "Nicotine"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "Who made the discovery of X-rays?",
+   "options": [
+    "James Watt",
+    "Wilhelm Conrad Röntgen",
+    "Thomas Alva Edison",
+    "Albert Einstein"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "What is an example of a bacterial pathogen?",
+   "options": [
+    "Measles ",
+    "Ringworm",
+    "Cholera",
+    "AIDS"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "What is the colour of unoxidized blood?",
+   "options": [
+    "Red",
+    "Green",
+    "Purple",
+    "Blue"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "Which of these two plates are best know for forming earthquakes and tsunami's? ",
+   "options": [
+    "Transform Plate Boundaries/Divergent Plate Boundaries",
+    "Convergent Plate Boundaries/Oceanic Crust",
+    "Divergent Plate Boundaries/Convergent/Oceanic Crust",
+    "Oceanic & Continental Crust/Transform Plate Boundaries"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "What is the first element on the periodic table?",
+   "options": [
+    "Hydrogen",
+    "Helium",
+    "Oxygen",
+    "Lithium"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "What is the standard SI unit for distance?",
+   "options": [
+    "Angstrom",
+    "Fathom",
+    "Foot",
+    "Metre"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "What does the letter 'S' stand for in 'NASA'?",
+   "options": [
+    "Science",
+    "Star",
+    "Society",
+    "Space"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "The human heart has how many chambers?",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "6"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "How many planets are there in the Solar System?",
+   "options": [
+    "11",
+    "10",
+    "8",
+    "9"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "What is the medical term for low blood sugar?",
+   "options": [
+    "Hypoxia",
+    "Hypothermia",
+    "Hypothyroidism",
+    "Hypoglycemia"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "Which of these Elements is a metalloid?",
+   "options": [
+    "Tin",
+    "Rubidium",
+    "Bromine",
+    "Antimony"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "What cell organelle is known as \"the powerhouse of the cell?\"",
+   "options": [
+    "Mitochondria",
+    "Golgi apparatus",
+    "Nucleus",
+    "Endoplasmic reticulum"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "What is the standard atomic weight of a Plutonium nucleus?",
+   "options": [
+    "244",
+    "481",
+    "94",
+    "128"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "Who discovered the Law of Gravity?",
+   "options": [
+    "Galileo Galilei",
+    "Albert Einstein",
+    "Charles Darwin",
+    "Sir Isaac Newton"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Science & Nature",
+   "text": "What do you study if you are studying entomology?",
+   "options": [
+    "Fish",
+    "Humans",
+    "Insects",
+    "the Brain"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Sports",
+   "text": "Who won the UEFA Champions League in 2017?",
+   "options": [
+    "Juventus F.C.",
+    "AS Monaco FC",
+    "Atletico Madrid",
+    "Real Madrid C.F."
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Sports",
+   "text": "What city did the Lakers represent before relocating to Los Angeles?",
+   "options": [
+    "San Francisco",
+    "Philadelphia",
+    "Chicago",
+    "Minneapolis"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Sports",
+   "text": "The UEFA Champions League is an annual club football competition featuring clubs from which continent?",
+   "options": [
+    "Asia",
+    "Europe",
+    "South America",
+    "Africa"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Sports",
+   "text": "Which Formula One driver was nicknamed 'The Professor'?",
+   "options": [
+    "Emerson Fittipaldi",
+    "Niki Lauda",
+    "Alain Prost",
+    "Ayrton Senna"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Sports",
+   "text": "\"Stadium of Light\" is the home stadium for which soccer team?",
+   "options": [
+    "Sunderland FC",
+    "Manchester United",
+    "Paris Saints-Germain",
+    "Barcelona FC"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Sports",
+   "text": "Who won the premier league title in the 2015-2016 season following a fairy tale run?",
+   "options": [
+    "Stoke City",
+    "Tottenham Hotspur",
+    "Leicester City",
+    "Watford"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Sports",
+   "text": "Which player has scored the most goals in the England Premier League (EPL)?",
+   "options": [
+    "Didier Drogba",
+    "Wayne Rooney",
+    "Lionel Messi",
+    "Alan Shearer"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Sports",
+   "text": "Which of these teams has Jaromir Jagr not played for?",
+   "options": [
+    "New York Islanders",
+    "New Jersey Devils",
+    "Dallas Stars",
+    "Calgary Flames"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Sports",
+   "text": "In Baseball, how many times does the ball have to be pitched outside of the strike zone before the batter is walked?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Sports",
+   "text": "Who won the \"Champions League\" in 1999?",
+   "options": [
+    "Liverpool",
+    "Bayern Munich",
+    "Barcelona",
+    "Manchester United"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Sports",
+   "text": "Which of these countries' national teams qualified for the 2018 FIFA World Cup in Russia?",
+   "options": [
+    "Italy",
+    "Tunisia",
+    "United States of America",
+    "Netherlands"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Sports",
+   "text": "In the 2014 FIFA World Cup, what was the final score in the match Brazil - Germany?",
+   "options": [
+    "1-7",
+    "1-6",
+    "1-5",
+    "2-6"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Sports",
+   "text": "What team won the 2016 MLS Cup?",
+   "options": [
+    "Montreal Impact",
+    "Colorado Rapids",
+    "Seattle Sounders",
+    "Toronto FC"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Sports",
+   "text": "Which of these teams isn't a member of the NHL's \"Original Six\" era?",
+   "options": [
+    "Boston Bruins",
+    "Toronto Maple Leafs",
+    "New York Rangers",
+    "Philadelphia Flyers"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Sports",
+   "text": "How many games did Arsenal FC go unbeaten during the 2003-2004 season of the English Premier League",
+   "options": [
+    "51",
+    "49",
+    "38",
+    "22"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Sports",
+   "text": "Who is Manchester United's top premier league goal scorer?",
+   "options": [
+    "David Beckham",
+    "Sir Bobby Charlton",
+    "Ryan Giggs",
+    "Wayne Rooney"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Sports",
+   "text": "Which two teams played in Super Bowl XLII?",
+   "options": [
+    "The Seattle Seahawks & The Denver Broncos",
+    "The New York Giants & The New England Patriots",
+    "The Green Bay Packers & The Pittsburgh Steelers",
+    "The Philadelphia Eagles & The New England Patriots"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Sports",
+   "text": "In Formula 1, the Virtual Safety Car was introduced following the fatal crash of which driver?",
+   "options": [
+    "Ronald Ratzenberger",
+    "Jules Bianchi",
+    "Ayrton Senna",
+    "Gilles Villeneuve"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Sports",
+   "text": "Who was the first footballer to score 200 goals in the English Premier League?",
+   "options": [
+    "Alan Shearer",
+    "Thierry Henry",
+    "Wayne Rooney",
+    "Robbie Fowler"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Sports",
+   "text": "Which NFL team plays for New England?",
+   "options": [
+    "Dolphins",
+    "49ers",
+    "Chiefs",
+    "Patriots"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Sports",
+   "text": "Which sport is NOT traditionally played during the Mongolian Naadam festival?",
+   "options": [
+    "Horse-Racing",
+    "Wrestling",
+    "Archery",
+    "American Football"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Sports",
+   "text": "Which English football club has the nickname 'The Foxes'?",
+   "options": [
+    "Bradford City",
+    "West Bromwich Albion",
+    "Leicester City",
+    "Northampton Town"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Sports",
+   "text": "What team did England beat to win in the 1966 World Cup final?",
+   "options": [
+    "West Germany",
+    "Soviet Union",
+    "Portugal",
+    "Brazil"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Sports",
+   "text": "What is the most common type of pitch thrown by pitchers in baseball?",
+   "options": [
+    "Fastball",
+    "Screwball",
+    "Palmball",
+    "Slowball"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Sports",
+   "text": "Who won the 2016 Formula 1 World Driver's Championship?",
+   "options": [
+    "Kimi Raikkonen",
+    "Lewis Hamilton",
+    "Max Verstappen",
+    "Nico Rosberg"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Sports",
+   "text": "When was the first official international game played?",
+   "options": [
+    "1865",
+    "1872",
+    "1863",
+    "1880"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Sports",
+   "text": "Who won the 1994 San Marino Grand Prix, the race in which Ayrton Senna was killed?",
+   "options": [
+    "Mika Häkkinen",
+    "Nicola Larini",
+    "Gerhard Berger",
+    "Michael Schumacher"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Sports",
+   "text": "Which NBA player won Most Valuable Player for the 1999-2000 season?",
+   "options": [
+    "Allen Iverson",
+    "Shaquille O'Neal",
+    "Kobe Bryant",
+    "Paul Pierce"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Sports",
+   "text": "Who is often called \"the Maestro\" in the men's tennis circuit?",
+   "options": [
+    "Pete Sampras",
+    "Roger Federer",
+    "Bill Tilden",
+    "Boris Becker"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Sports",
+   "text": "Which country did Kabaddi, a contact sport involving tackling, originate from?",
+   "options": [
+    "Turkey",
+    "Cambodia",
+    "India",
+    "Australia"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Sports",
+   "text": "How many points did LeBron James score in his first NBA game?",
+   "options": [
+    "25",
+    "69",
+    "19",
+    "41"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Sports",
+   "text": "Which team has won the most Stanley Cups in the NHL?",
+   "options": [
+    "Montreal Canadians",
+    "Detroit Red Wings",
+    "Chicago Blackhawks",
+    "Toronto Maple Leafs"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Sports",
+   "text": "How many scoring zones are there on a conventional dart board?",
+   "options": [
+    "62",
+    "82",
+    "42",
+    "102"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Sports",
+   "text": "Who has played the most tournaments on the Brazilian national soccer team?",
+   "options": [
+    "Cafu",
+    "Roberto Carlos",
+    "Ronaldo",
+    "Kaká"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Sports",
+   "text": "Which of the following sports is not part of the triathlon?",
+   "options": [
+    "Cycling",
+    "Swimming",
+    "Running",
+    "Horse-Riding"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Sports",
+   "text": "Which driver has been the Formula 1 world champion for a record 7 times?",
+   "options": [
+    "Fernando Alonso",
+    "Ayrton Senna",
+    "Jim Clark",
+    "Michael Schumacher"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Sports",
+   "text": "In what year did Steaua București win the European Cup, actual UEFA Champions League, against FC Barcelona?",
+   "options": [
+    "1986",
+    "1982",
+    "1989",
+    "1990"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Sports",
+   "text": "Which soccer team won the Copa América Centenario 2016?",
+   "options": [
+    "Brazil",
+    "Chile",
+    "Argentina",
+    "Colombia"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Sports",
+   "text": "Which soccer team won the Copa América 2015 Championship ?",
+   "options": [
+    "Paraguay",
+    "Brazil",
+    "Chile",
+    "Argentina"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Sports",
+   "text": "Which country hosted the 2020 Summer Olympics?",
+   "options": [
+    "Australia",
+    "Japan",
+    "Germany",
+    "China"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Sports",
+   "text": "Which of these English football clubs is based in Liverpool?",
+   "options": [
+    "Arsenal",
+    "West Ham United",
+    "Everton",
+    "Crystal Palace"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Sports",
+   "text": "What national team won the 2016 edition of UEFA European Championship?",
+   "options": [
+    "France",
+    "Portugal",
+    "England",
+    "Germany"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Sports",
+   "text": "At which bridge does the annual Oxford and Cambridge boat race start?",
+   "options": [
+    "Battersea",
+    "Hammersmith",
+    "Vauxhall ",
+    "Putney"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Geography",
+   "text": "Montreal is in which Canadian province?",
+   "options": [
+    "Nova Scotia",
+    "Quebec",
+    "Ontario",
+    "Alberta"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Geography",
+   "text": "What is the largest lake in the African continent?",
+   "options": [
+    "Lake Victoria",
+    "Lake Malawi",
+    "Lake Tanganyika",
+    "Lake Turkana"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Geography",
+   "text": "All of the following are classified as Finno-Ugric languages EXCEPT:",
+   "options": [
+    "Estonian",
+    "Finnish",
+    "Hungarian",
+    "Samoyedic"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Geography",
+   "text": "Which of these countries is NOT located in Africa?",
+   "options": [
+    "Burkina Faso",
+    "Algeria",
+    "Suriname",
+    "Mozambique"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Geography",
+   "text": "How many countries are inside the United Kingdom?",
+   "options": [
+    "Three",
+    "One",
+    "Two",
+    "Four"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Geography",
+   "text": "What island in the Canary Islands was the scene of one of the worst air disasters in history with the collision of two jumbo jets?",
+   "options": [
+    "Tenerife",
+    "Gran Canaria",
+    "Fuerteventura",
+    "Maui"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Geography",
+   "text": "How many countries does Spain have a land border with?",
+   "options": [
+    "3",
+    "5",
+    "2",
+    "4"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Geography",
+   "text": "How many independent countries are there within the continent of South America?",
+   "options": [
+    "9",
+    "10",
+    "12",
+    "8"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Geography",
+   "text": "The Space Needle is located in which city?",
+   "options": [
+    "Seattle",
+    "Los Angles",
+    "Toronto",
+    "Vancouver"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Geography",
+   "text": "In which ocean is the Réunion island?",
+   "options": [
+    "South Pacific Ocean",
+    "Atlantic Ocean",
+    "North Pacific Ocean",
+    "Indian Ocean"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Geography",
+   "text": "What country is the second largest in the world by area?",
+   "options": [
+    "China",
+    "Canada",
+    "Russia",
+    "United States of America"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Geography",
+   "text": "Which of the following European languages is classified as a \"language isolate?\"",
+   "options": [
+    "Galician",
+    "Maltese",
+    "Hungarian",
+    "Basque"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Geography",
+   "text": "What is the capital of Indonesia?",
+   "options": [
+    "Palembang",
+    "Jakarta",
+    "Medan",
+    "Bandung"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Geography",
+   "text": "What is the capital of Scotland?",
+   "options": [
+    "Glasgow",
+    "Dundee",
+    "Edinburgh",
+    "London"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Geography",
+   "text": "Kuala Lumpur is the capital of which country?",
+   "options": [
+    "Indonesia",
+    "Singapore",
+    "Thailand",
+    "Malaysia"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Geography",
+   "text": "What continent is the country Lesotho in?",
+   "options": [
+    "Europe",
+    "Asia",
+    "South America",
+    "Africa"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Geography",
+   "text": "How many provinces are in the Netherlands?",
+   "options": [
+    "12",
+    "13",
+    "10",
+    "14"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Geography",
+   "text": "The Pyrenees mountains are located on the border of which two countries?",
+   "options": [
+    "Italy and Switzerland",
+    "France and Spain",
+    "Norway and Sweden",
+    "Russia and Ukraine"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Geography",
+   "text": "Which islands below have been claimed by both Japan and Russia?",
+   "options": [
+    "Chagos Islands",
+    "Paracel Islands",
+    "Spratly Islands",
+    "Kuril Islands"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Geography",
+   "text": "Where was the ancient city of Pompeii?",
+   "options": [
+    "Italy",
+    "South America",
+    "Pompilanus",
+    "East Africa"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Geography",
+   "text": "What is the capital of Peru?",
+   "options": [
+    "Buenos Aires",
+    "Lima",
+    "Montevideo",
+    "Santiago"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Geography",
+   "text": "How many countries are larger than Australia?",
+   "options": [
+    "6",
+    "4",
+    "3",
+    "5"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Geography",
+   "text": "Which is the largest city in Morocco?",
+   "options": [
+    "Casablanca",
+    "Fes",
+    "Rabat",
+    "Sale"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Geography",
+   "text": "Which is the largest of these 4 islands?",
+   "options": [
+    "Cuba",
+    "Borneo",
+    "Madagascar",
+    "Great Britain"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Geography",
+   "text": "Which of these countries is not a United Nations member state?",
+   "options": [
+    "South Sudan",
+    "Montenegro",
+    "Niue",
+    "Tuvalu"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Geography",
+   "text": "In which country is located the municipality of Arteijo?",
+   "options": [
+    "Morocco",
+    "Belgium",
+    "Spain",
+    "France"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Geography",
+   "text": "On which continent/s is the entire country of Spain specifically located when taking into account all of its territory?",
+   "options": [
+    "Europe and Africa",
+    "Europe",
+    "Europe and Asia",
+    "Europe, Africa and Asia"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Geography",
+   "text": "Eritrea, which became the 182nd member of the UN in 1993, is in the continent of?",
+   "options": [
+    "Asia",
+    "South America",
+    "Europe",
+    "Africa"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Geography",
+   "text": "Which country does Austria not border?",
+   "options": [
+    "Switzerland",
+    "France",
+    "Slovenia",
+    "Slovakia"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Geography",
+   "text": "Which of these is NOT an island that is part of the Philippines?",
+   "options": [
+    "Mindanao",
+    "Luzon",
+    "Java",
+    "Palawan"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Geography",
+   "text": "Which of these Mediterranian islands is under the sovereign rule of France?",
+   "options": [
+    "Corsica",
+    "Sardinia",
+    "Majorca",
+    "Malta"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Geography",
+   "text": "What's the first National Park designated in the United States?",
+   "options": [
+    "Yosemite",
+    "Rocky Mountain",
+    "Yellowstone",
+    "Sequoia "
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Geography",
+   "text": " What is the only nation that borders both Uruguay and Venezuela?",
+   "options": [
+    "Chile",
+    "Mexico",
+    "Panama",
+    "Brazil"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Geography",
+   "text": "How many sovereign states are members of the United Nations?",
+   "options": [
+    "153",
+    "195",
+    "178",
+    "201"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Geography",
+   "text": "Which of the following countries banned the use of personal genetic ancestry tests?",
+   "options": [
+    "Canada",
+    "Germany",
+    "Sweden",
+    "Austria"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "History",
+   "text": "How many Sister Ships were related to the TItanic?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "History",
+   "text": "When did Norway become free from Sweden?",
+   "options": [
+    "1925",
+    "1905",
+    "1814",
+    "1834"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "History",
+   "text": "In which year was Constantinople conquered by the Turks?",
+   "options": [
+    "1453",
+    "1454",
+    "1440",
+    "1435"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "History",
+   "text": "What is the name given to the series of confrontations between the UK and Iceland over North Atlantic fishing rights?",
+   "options": [
+    "The Lobster Wars",
+    "The Mackerel Wars",
+    "The Halibut Wars",
+    "The Cod Wars"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "History",
+   "text": "How long did World War II last?",
+   "options": [
+    "4 years",
+    "5 years",
+    "6 years",
+    "7 years"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "History",
+   "text": " What Russian automatic gas-operated assault rifle was developed in the Soviet Union in 1947, and is still popularly used today?",
+   "options": [
+    "RPK",
+    "MG 42",
+    "M16",
+    "AK-47"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "History",
+   "text": "Adolf Hitler was born on which date?",
+   "options": [
+    "June 12, 1889",
+    "February 6, 1889",
+    "April 20, 1889",
+    "April 16, 1889"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "History",
+   "text": "In what prison was Adolf Hitler held in 1924?",
+   "options": [
+    "Landsberg Prison",
+    "Ebrach Abbey",
+    "Hohenasperg",
+    "Spandau Prison"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "History",
+   "text": "Who rode on horseback to warn the Minutemen that the British were coming during the U.S. Revolutionary War?",
+   "options": [
+    "Thomas Paine",
+    "Paul Revere",
+    "Nathan Hale",
+    "Henry Longfellow"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "History",
+   "text": "The collapse of the Soviet Union took place in which year?",
+   "options": [
+    "1891",
+    "1992",
+    "1990",
+    "1991"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "History",
+   "text": "Which U.S. President was famously 'attacked' by a swimming rabbit?",
+   "options": [
+    "Lydon B. Johnson",
+    "Gerald Ford",
+    "Jimmy Carter",
+    "Ronald Reagan"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "History",
+   "text": "What is the historical name of Sri Lanka?",
+   "options": [
+    "Badulla",
+    "Colombo",
+    "Myanmar",
+    "Ceylon"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "History",
+   "text": "Who was the first mammal successfully launched into Earth's orbit?",
+   "options": [
+    "Laika, the dog",
+    "Belka, the dog",
+    "Ham, the chimpanzee",
+    "Baker, the monkey"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "History",
+   "text": "America's Strategic Defense System during the Cold War was nicknamed after this famous movie.",
+   "options": [
+    "Alien",
+    "Blade Runner",
+    "Star Wars",
+    "Jaws"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "History",
+   "text": "When was the Grand Patriotic War in the USSR concluded?",
+   "options": [
+    "August 9th, 1945",
+    "December 11th, 1945",
+    "September 2nd, 1945",
+    "May 9th, 1945"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "History",
+   "text": "The Thirty Years War ended with which treaty?",
+   "options": [
+    "Peace of Prague",
+    "Peace of Westphalia",
+    "Treaty of Versailles",
+    "Treaty of Paris"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "History",
+   "text": "A collection of Sanskrit hymns and verses known as the Vedas are sacred texts in what religion?",
+   "options": [
+    "Hinduism",
+    "Islam",
+    "Buddhism",
+    "Judaism"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "History",
+   "text": "Which of these facilities was not present on the Titanic?",
+   "options": [
+    "Squash court",
+    "Fainting room",
+    "Turkish bath",
+    "Kennel"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "History",
+   "text": "Who was the leader of the Communist Party of Yugoslavia ?",
+   "options": [
+    "Aleskandar Petrovic",
+    "Karadjordje Petrovic",
+    "Milos Obilic",
+    "Josip Broz Tito"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "History",
+   "text": "In which country was the Statue of Liberty built and exported to the United States of America?",
+   "options": [
+    "France",
+    "Spain",
+    "England",
+    "Germany"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "History",
+   "text": "The RMS Titanic sunk during her maiden voyage from Southampton, England to which American city?",
+   "options": [
+    "New York City",
+    "Philadelphia",
+    "Washington",
+    "Boston "
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "History",
+   "text": "In what year did Neil Armstrong and Buzz Aldrin land on the moon?",
+   "options": [
+    "1966",
+    "1965",
+    "1969",
+    "1973"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "History",
+   "text": "What is the bloodiest event in United States history, in terms of casualties?",
+   "options": [
+    "Battle of Antietam",
+    "D-Day",
+    "September 11th",
+    "Pearl Harbor"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "History",
+   "text": "In which one of these cities did the Great Stink of 1858 occur?",
+   "options": [
+    "New York",
+    "Moscow",
+    "Berlin",
+    "London"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "History",
+   "text": "Which one of these countries was NOT in the Central Powers during WWI?",
+   "options": [
+    "Austria-Hungary",
+    "Turkey",
+    "Spain",
+    "Germany"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "History",
+   "text": "Who famously coined the phrase \"I think, therefore I am\"?",
+   "options": [
+    "Plato",
+    "Shakespeare",
+    "Descartes",
+    "Aristotle"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "History",
+   "text": "Who was the first prime minister of Canada?",
+   "options": [
+    "John Macdonald",
+    "Robert Borden",
+    "John Abbott",
+    "Alexander Mackenzie"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "History",
+   "text": "In World War I, what was the name of the alliance of Germany, Austria-Hungary, the Ottoman Empire, and Bulgaria?",
+   "options": [
+    "The Axis Powers",
+    "The Central Powers",
+    "Authoritarian Alliance",
+    "The Federation of Empires"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "History",
+   "text": "What year did the Battle of Agincourt take place?",
+   "options": [
+    "1415",
+    "1463",
+    "1422",
+    "1401"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "History",
+   "text": "When was the People's Republic of China founded?",
+   "options": [
+    "December 6, 1950",
+    "October 1, 1949",
+    "April 3, 1947",
+    "May 7, 1945"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "History",
+   "text": "Who was the first wife of King Henry VIII?",
+   "options": [
+    "Jane Seymour",
+    "Anne Boleyn",
+    "Anne of Cleves",
+    "Catherine of Aragon"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "History",
+   "text": "What year did the Boxing Day earthquake & tsunami occur in the Indian Ocean?",
+   "options": [
+    "2002",
+    "2008",
+    "2006",
+    "2004"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "History",
+   "text": "What is the name of the US Navy spy ship which was attacked and captured by North Korean forces in 1968?",
+   "options": [
+    "USS Pueblo",
+    "USS Constitution",
+    "USS North Carolina",
+    "USS Indianapolis"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "History",
+   "text": "In what year did Texas secede from Mexico?",
+   "options": [
+    "1845",
+    "1838",
+    "1836",
+    "1844"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "What UK Train does NOT go over 125MPH?",
+   "options": [
+    "Javelin",
+    "Pendolino",
+    "Sprinter",
+    "Class 43"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "When was Cadillac founded?",
+   "options": [
+    "1985",
+    "1902",
+    "1898",
+    "1964"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Cars",
+   "text": "Automobiles produced by Tesla Motors operate on which form of energy?",
+   "options": [
+    "Electricity",
+    "Nuclear",
+    "Gasoline",
+    "Diesel"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Cars",
+   "text": "The LS7 engine is how many cubic inches?",
+   "options": [
+    "346",
+    "427",
+    "376",
+    "364"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Cars",
+   "text": "Which of the following vehicles from Ford is named after a WW2 Fighter Plane?",
+   "options": [
+    "Ranger",
+    "Mustang",
+    "Galaxy",
+    "Explorer"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Cars",
+   "text": "Which of the following collision avoidance systems helps airplanes avoid colliding with each other?",
+   "options": [
+    "OCAS",
+    "TCAS",
+    "TAWS",
+    "GPWS"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Cars",
+   "text": "Which supercar company is from Sweden?",
+   "options": [
+    "McLaren",
+    "Lamborghini",
+    "Bugatti",
+    "Koenigsegg"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Cars",
+   "text": "Which of the following car manufacturers had a war named after it?",
+   "options": [
+    "Ford",
+    "Toyota",
+    "Volkswagen",
+    "Honda"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Cars",
+   "text": "What is the name of Nissan's most popular electric car?",
+   "options": [
+    "Deer",
+    "Roots",
+    "Tree",
+    "Leaf"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Cars",
+   "text": "Enzo Ferrari was originally an auto racer for what manufacturer before founding his own car company?",
+   "options": [
+    "Mercedes Benz",
+    "Bentley",
+    "Alfa Romeo",
+    "Auto Union"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "What part of an automobile engine uses lobes to open and close intake and exhaust valves, and allows an air/fuel mixture into the engine?",
+   "options": [
+    "Camshaft",
+    "Piston",
+    "Drive shaft",
+    "Crankshaft"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Cars",
+   "text": "What are the cylinder-like parts that pump up and down within the engine?",
+   "options": [
+    "ABS",
+    "Radiators",
+    "Pistons",
+    "Leaf Springs"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "Which car tire manufacturer is famous for its \"P Zero\" line?",
+   "options": [
+    "Bridgestone",
+    "Pirelli",
+    "Goodyear",
+    "Michelin"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Cars",
+   "text": "Which car manufacturer created the \"Aventador\"?",
+   "options": [
+    "Bugatti",
+    "Pagani",
+    "Ferrari",
+    "Lamborghini"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Cars",
+   "text": "When was Tesla founded?",
+   "options": [
+    "2003",
+    "2008",
+    "2007",
+    "2005"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Cars",
+   "text": "Which of these automotive brands originated in Sweden?",
+   "options": [
+    "Volvo",
+    "Lincoln",
+    "Mercedes",
+    "Acura"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Cars",
+   "text": "What country is the Hussarya supercar, made by the car manufacturer \"Arrinera\", assembled in?",
+   "options": [
+    "Sweden",
+    "Poland",
+    "Italy",
+    "China"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Cars",
+   "text": "Complete the following analogy: Audi is to Volkswagen as Infiniti is to ?",
+   "options": [
+    "Subaru",
+    "Hyundai",
+    "Nissan",
+    "Honda"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "Which of these car models are produced by Lamborghini?",
+   "options": [
+    "918",
+    "Aventador",
+    "Chiron",
+    "Huayra"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Cars",
+   "text": "What is the fastest road legal car in the world?",
+   "options": [
+    "Pagani Huayra BC",
+    "Hennessy Venom GT",
+    "Koenigsegg Agera RS",
+    "Bugatti Veyron Super Sport"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "Which of the following vehicles featured a full glass roof at base model?",
+   "options": [
+    "Chevy Volt",
+    "Honda Odyssey",
+    "Renault Avantime",
+    "Mercedes-Benz A-Class"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "The LS1 engine is how many cubic inches?",
+   "options": [
+    "360",
+    "350",
+    "355",
+    "346"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Cars",
+   "text": "Which of these cars is NOT considered one of the 5 Modern Supercars by Ferrari?",
+   "options": [
+    "Enzo Ferrari",
+    "F40",
+    "288 GTO",
+    "Testarossa"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Cars",
+   "text": "The LS2 engine is how many cubic inches?",
+   "options": [
+    "376",
+    "346",
+    "364",
+    "402"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "Which car tire manufacturer is famous for its \"Eagle\" brand of tires, and is the official tire supplier of NASCAR?",
+   "options": [
+    "Michelin",
+    "Pirelli",
+    "Goodyear",
+    "Bridgestone"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "Which Italian city is home of the car manufacturer 'Fiat'?",
+   "options": [
+    "Rome",
+    "Modena",
+    "Turin",
+    "Maranello"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "The Italian automaker Lamborghini uses what animal as its logo?",
+   "options": [
+    "Snake",
+    "Bull",
+    "Horse",
+    "Bat"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Cars",
+   "text": "Which of the following car models has been badge-engineered (rebadged) the most?",
+   "options": [
+    "Suzuki Swift",
+    "Chevy Camaro",
+    "Holden Monaro",
+    "Isuzu Trooper"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Cars",
+   "text": "Jaguar Cars was previously owned by which car manfacturer?",
+   "options": [
+    "Ford",
+    "Chrysler",
+    "General Motors",
+    "Fiat"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Cars",
+   "text": "During World War 2, with tank was the most fear by the allies?",
+   "options": [
+    "Mks Matilda II",
+    "Marder III",
+    "PanzerKampfwagen VI Tiger ",
+    "PanzerKampfwagen V Panther"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Cars",
+   "text": "What manufacturer made the car used in Back to the Future?",
+   "options": [
+    "Toyota",
+    "Daihatsu",
+    "DeLorean",
+    "Ford"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "What do the 4 Rings in Audi's Logo represent?",
+   "options": [
+    "States in which Audi makes the most sales",
+    "Countries in which Audi makes the most sales",
+    "Previously independent automobile manufacturers",
+    "Main cities vital to Audi"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "Which of the following passenger jets is the longest?",
+   "options": [
+    "Airbus A330-200",
+    "Boeing 747-8",
+    "Boeing 787-10",
+    "Airbus A350-1000"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Cars",
+   "text": "What was the first vehicle that came with air conditioning as a factory standard?",
+   "options": [
+    "Ford",
+    "Hudson",
+    "Packard",
+    "Tucker"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Cars",
+   "text": "Which car brand does NOT belong to General Motors?",
+   "options": [
+    "Ford",
+    "Buick",
+    "Cadillac",
+    "Chevrolet"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Cars",
+   "text": "The British Rail Class 700, Class 707 and the Class 717 are part of what train family?",
+   "options": [
+    "Desiro City",
+    "Electrostar",
+    "Aventra",
+    "Networker"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Dune",
+   "text": "In what year was Frank Herbert's novel Dune first published as a book?",
+   "options": [
+    "1972",
+    "1957",
+    "1965",
+    "1969"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Dune",
+   "text": "Which publisher, better known for car repair manuals, first published Dune?",
+   "options": [
+    "Ace Books",
+    "Haynes",
+    "Penguin",
+    "Chilton Books"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Dune",
+   "text": "What is the name of the ocean world ruled by House Atreides before Arrakis?",
+   "options": [
+    "Caladan",
+    "Kaitain",
+    "Salusa Secundus",
+    "Giedi Prime"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Dune",
+   "text": "Which Atreides doctor betrays Duke Leto?",
+   "options": [
+    "Thufir Hawat",
+    "Stilgar",
+    "Dr. Wellington Yueh",
+    "Gurney Halleck"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Dune",
+   "text": "What is the name of the Padishah Emperor in Dune?",
+   "options": [
+    "Shaddam IV",
+    "Elrood IX",
+    "Vladimir",
+    "Leto II"
+   ],
+   "correct": 0,
+   "note": "House Corrino"
+  },
+  {
+   "topic": "Dune",
+   "text": "Who opens every chapter of Dune with an epigraph?",
+   "options": [
+    "Princess Irulan",
+    "Chani",
+    "Alia",
+    "Lady Jessica"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Dune",
+   "text": "What is the test with a poisoned needle that Reverend Mother Mohiam gives Paul called?",
+   "options": [
+    "Kanly",
+    "Gom jabbar",
+    "Water of Life",
+    "Crysknife"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Dune",
+   "text": "Which Dune sequel was published first?",
+   "options": [
+    "Dune Messiah",
+    "Children of Dune",
+    "Heretics of Dune",
+    "God Emperor of Dune"
+   ],
+   "correct": 0,
+   "note": "1969"
+  },
+  {
+   "topic": "Dune",
+   "text": "Which director's planned Dune film in the 1970s was famously never made?",
+   "options": [
+    "Ridley Scott",
+    "Stanley Kubrick",
+    "Alejandro Jodorowsky",
+    "David Lynch"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Dune",
+   "text": "Which Dune film did David Lynch release, and in what year?",
+   "options": [
+    "Dune, 1992",
+    "Dune, 2000",
+    "Dune, 1979",
+    "Dune, 1984"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Dune",
+   "text": "How many Oscars did Denis Villeneuve's Dune (2021) win?",
+   "options": [
+    "Two",
+    "Six",
+    "Four",
+    "Ten"
+   ],
+   "correct": 1,
+   "note": "It was nominated for ten"
+  },
+  {
+   "topic": "Dune",
+   "text": "Who is Duke Leto's Mentat?",
+   "options": [
+    "Gurney Halleck",
+    "Piter de Vries",
+    "Thufir Hawat",
+    "Duncan Idaho"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "In what year was The Hobbit published?",
+   "options": [
+    "1945",
+    "1937",
+    "1925",
+    "1954"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "Into how many volumes was The Lord of the Rings originally published?",
+   "options": [
+    "Six",
+    "Two",
+    "Four",
+    "Three"
+   ],
+   "correct": 3,
+   "note": "Internally it is divided into six books"
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "Which volume was published first, in July 1954?",
+   "options": [
+    "The Hobbit",
+    "The Two Towers",
+    "The Return of the King",
+    "The Fellowship of the Ring"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "How many Academy Awards did The Return of the King (2003) win?",
+   "options": [
+    "7",
+    "9",
+    "11",
+    "13"
+   ],
+   "correct": 2,
+   "note": "Tied with Ben-Hur and Titanic"
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "Who directed the 1978 animated version of The Lord of the Rings?",
+   "options": [
+    "Peter Jackson",
+    "Don Bluth",
+    "Gary Kurtz",
+    "Ralph Bakshi"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "In which fire is the One Ring destroyed?",
+   "options": [
+    "Mount Doom",
+    "The forges of Isengard",
+    "The Barad-dûr furnace",
+    "Moria"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "Which university's library holds the original Lord of the Rings manuscripts?",
+   "options": [
+    "Yale University",
+    "Marquette University",
+    "Oxford University",
+    "Harvard University"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "Which 2003 BBC poll named The Lord of the Rings Britain's best-loved novel?",
+   "options": [
+    "Great Reads",
+    "The Nation's Choice",
+    "The Big Read",
+    "Book of the Year"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "Which studio produced Peter Jackson's Lord of the Rings trilogy?",
+   "options": [
+    "Miramax",
+    "Universal",
+    "New Line Cinema",
+    "Lionsgate"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Lord of the Rings",
+   "text": "What was Tolkien's profession besides author?",
+   "options": [
+    "Botanist",
+    "Astronomer",
+    "Architect",
+    "Philologist"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Star Wars",
+   "text": "In which year did the original Star Wars film premiere?",
+   "options": [
+    "1975",
+    "1983",
+    "1977",
+    "1980"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Star Wars",
+   "text": "Who directed Return of the Jedi?",
+   "options": [
+    "Irvin Kershner",
+    "George Lucas",
+    "Gary Kurtz",
+    "Richard Marquand"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Star Wars",
+   "text": "Which film is Episode I of the saga?",
+   "options": [
+    "Attack of the Clones",
+    "The Phantom Menace",
+    "A New Hope",
+    "Rogue One"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Star Wars",
+   "text": "In which year did Disney agree to buy Lucasfilm?",
+   "options": [
+    "2008",
+    "2015",
+    "2012",
+    "2010"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Star Wars",
+   "text": "Which English studio hosted production of the first Star Wars film?",
+   "options": [
+    "Pinewood Studios",
+    "Elstree Studios",
+    "Ealing Studios",
+    "Shepperton Studios"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Star Wars",
+   "text": "Which film did Gareth Edwards direct?",
+   "options": [
+    "Rogue One",
+    "Solo",
+    "The Last Jedi",
+    "The Force Awakens"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Star Wars",
+   "text": "Who directed Solo: A Star Wars Story?",
+   "options": [
+    "Jon Favreau",
+    "Rian Johnson",
+    "J. J. Abrams",
+    "Ron Howard"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Star Wars",
+   "text": "Which film did Rian Johnson direct?",
+   "options": [
+    "The Force Awakens",
+    "Rogue One",
+    "The Rise of Skywalker",
+    "The Last Jedi"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Star Wars",
+   "text": "What was the first live-action Star Wars TV series, which debuted in 2019 on Disney+?",
+   "options": [
+    "Andor",
+    "The Book of Boba Fett",
+    "Obi-Wan Kenobi",
+    "The Mandalorian"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Star Wars",
+   "text": "Which Star Wars film was released in December 2015?",
+   "options": [
+    "The Force Awakens",
+    "Revenge of the Sith",
+    "Rogue One",
+    "The Last Jedi"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Star Wars",
+   "text": "George Lucas began developing Star Wars after failing to get the rights to which property?",
+   "options": [
+    "Buck Rogers",
+    "Dune",
+    "Flash Gordon",
+    "Star Trek"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "In which year was Harry Potter and the Philosopher's Stone first published?",
+   "options": [
+    "2001",
+    "1997",
+    "1999",
+    "1995"
+   ],
+   "correct": 1
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "Which publisher first published the Harry Potter books in the UK?",
+   "options": [
+    "Scholastic",
+    "Penguin",
+    "Bloomsbury",
+    "HarperCollins"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "How many novels are in the main Harry Potter series?",
+   "options": [
+    "Seven",
+    "Eight",
+    "Nine",
+    "Six"
+   ],
+   "correct": 0
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "Which Harry Potter book is the longest?",
+   "options": [
+    "Goblet of Fire",
+    "Deathly Hallows",
+    "Order of the Phoenix",
+    "Half-Blood Prince"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "In which year was the final book, Deathly Hallows, published?",
+   "options": [
+    "2009",
+    "2003",
+    "2007",
+    "2005"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "On a delayed train from which city to London did J. K. Rowling get the idea for Harry?",
+   "options": [
+    "Leeds",
+    "Birmingham",
+    "Edinburgh",
+    "Manchester"
+   ],
+   "correct": 3,
+   "note": "1990"
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "How many Harry Potter films did Warner Bros. make?",
+   "options": [
+    "Eight",
+    "Seven",
+    "Ten",
+    "Nine"
+   ],
+   "correct": 0,
+   "note": "2001–2011"
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "Which actor reads the British audiobooks of Harry Potter?",
+   "options": [
+    "Jim Dale",
+    "Stephen Fry",
+    "Alan Rickman",
+    "Hugh Laurie"
+   ],
+   "correct": 1,
+   "note": "Jim Dale reads the American ones"
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "What was the US title of the first Harry Potter book?",
+   "options": [
+    "Harry Potter and the Wizard's Stone",
+    "Harry Potter and the Mystic Stone",
+    "Harry Potter and the Sorcerer's Stone",
+    "Harry Potter and the Magic Stone"
+   ],
+   "correct": 2
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "Which stage play debuted in London in 2016?",
+   "options": [
+    "Fantastic Beasts Live",
+    "Harry Potter: The Musical",
+    "The Boy Who Lived",
+    "Harry Potter and the Cursed Child"
+   ],
+   "correct": 3
+  },
+  {
+   "topic": "Harry Potter",
+   "text": "In which year did the Warner Bros. Studio Tour London open?",
+   "options": [
+    "2010",
+    "2012",
+    "2008",
+    "2014"
+   ],
+   "correct": 1
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+  "title": "Christmas Pub Quiz",
+  "points": 1000,
+  "time_limit": 20,
+  "questions": [
+    {
+      "text": "Which country started the tradition of the decorated Christmas tree?",
+      "options": [
+        "Sweden",
+        "Germany",
+        "USA",
+        "England"
+      ],
+      "correct": 1
+    },
+    {
+      "text": "Not counting Rudolph, how many reindeer pull Santa's sleigh in the classic poem?",
+      "options": [
+        "6",
+        "8",
+        "9",
+        "12"
+      ],
+      "correct": 1,
+      "note": "Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner and Blitzen."
+    },
+    {
+      "text": "Which of these was NOT one of the gifts of the Three Wise Men?",
+      "options": [
+        "Gold",
+        "Frankincense",
+        "Myrrh",
+        "Silver"
+      ],
+      "correct": 3
+    },
+    {
+      "text": "In 'Home Alone 2', which city does Kevin end up in?",
+      "options": [
+        "Chicago",
+        "Los Angeles",
+        "New York",
+        "Boston"
+      ],
+      "correct": 2
+    },
+    {
+      "text": "'Silent Night' was first performed in 1818 in which country?",
+      "options": [
+        "Germany",
+        "Austria",
+        "Switzerland",
+        "Poland"
+      ],
+      "correct": 1,
+      "note": "Stille Nacht, Oberndorf bei Salzburg."
+    },
+    {
+      "text": "Thanks to a famous ad campaign, what is the traditional Christmas meal in Japan?",
+      "options": [
+        "Sushi",
+        "Turkey",
+        "KFC fried chicken",
+        "Ramen"
+      ],
+      "correct": 2
+    },
+    {
+      "text": "Who says 'Bah, humbug!' in A Christmas Carol?",
+      "options": [
+        "Bob Cratchit",
+        "Ebenezer Scrooge",
+        "Jacob Marley",
+        "Tiny Tim"
+      ],
+      "correct": 1
+    },
+    {
+      "text": "On the fifth day of Christmas my true love gave to me...?",
+      "options": [
+        "Five golden rings",
+        "Five calling birds",
+        "Five French hens",
+        "Five geese a-laying"
+      ],
+      "correct": 0
+    },
+    {
+      "text": "Which plant do you traditionally kiss under at Christmas?",
+      "options": [
+        "Holly",
+        "Ivy",
+        "Mistletoe",
+        "Poinsettia"
+      ],
+      "correct": 2
+    },
+    {
+      "text": "In which year did Wham! release 'Last Christmas'?",
+      "options": [
+        "1982",
+        "1984",
+        "1986",
+        "1988"
+      ],
+      "correct": 1,
+      "note": "Beaten to number one by Band Aid's 'Do They Know It's Christmas?'"
+    }
+  ]
+}
