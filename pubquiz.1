@@ -1,0 +1,63 @@
+.TH PUBQUIZ 1 "" "pubquiz" "User Commands"
+.SH NAME
+pubquiz \- self-contained pub quiz server; players answer on their phones
+.SH SYNOPSIS
+.B pubquiz
+[\fIOPTIONS\fR]
+.SH DESCRIPTION
+Starts a web server. Players open the printed address (or scan the QR code on
+.IR /screen )
+on their phones and join with a name. A projector shows
+.I /screen
+and the host controls the game at
+.IR /host?key=KEY .
+State is kept in an embedded SQLite file, so a restart mid-party loses nothing.
+Everything (pages, question bank) is inside the binary; no internet is needed.
+.SH OPTIONS
+.TP
+.BI \-\-port " N"
+HTTP port (default 8080).
+.TP
+.BI \-\-questions " FILE"
+Run your own fixed quiz from a JSON file (alias \fB\-\-quiz\fR). A sample is written if the file does not exist.
+.TP
+.BI \-\-count " N"
+Number of random questions drawn from the built-in bank (default 10).
+.TP
+.BI \-\-bank " FILE"
+Replace the built-in question bank.
+.TP
+.BI \-\-db " FILE"
+SQLite state file (default pubquiz.db). Use a fresh file when changing questions or team settings.
+.TP
+.BI \-\-host-key " KEY"
+Password for the host page (default: random, printed at start).
+.TP
+.BI \-\-public-url " URL"
+Address encoded in the join QR code.
+.TP
+.B \-\-auto
+Hostless mode: any player presses Start; questions reveal and advance by timer or when everyone has answered.
+.TP
+.BI \-\-pause " SECS"
+Auto mode: how long each answer is shown (default 10).
+.TP
+.BI \-\-restart " SECS"
+Auto mode: countdown after the final result before a new round starts with the same players (default 60, 0 disables).
+.TP
+.BI \-\-teams " N" | NAMES
+Enable teams: N (2\-8) default names, or a comma separated list such as "Red,Blue,Green". Team score is the average of its members' points.
+.TP
+.BR \-h ", " \-\-help
+Show help.
+.TP
+.BR \-V ", " \-\-version
+Show version.
+.SH QUESTION FILE
+JSON with a title and a list of questions, each having text, options (2\-6), correct (zero-based index) and optional topic, note, points and time_limit. See the sample written by
+.BR \-\-questions .
+.SH EXAMPLES
+.nf
+pubquiz \-\-auto \-\-teams 3
+pubquiz \-\-questions my-quiz.json \-\-host-key secret
+.fi
