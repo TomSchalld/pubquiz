@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pubquiz Screen</title><link rel="stylesheet" href="/style.css"></head><body class="screen"><div class="wrap" id="app"></div>
+<script>
+const $app=document.getElementById('app'),L='ABCDEF';let S=null,sig='',deadline=0,limit=1,restartAt=0;
+function h(t,a,...c){const e=document.createElement(t);for(const k in a||{}){if(k==='class')e.className=a[k];else e.setAttribute(k,a[k])}
+ for(const x of c.flat())if(x!=null)e.append(x.nodeType?x:document.createTextNode(x));return e}
+function lb(rows){return h('table',{},rows.map(r=>h('tr',{},h('td',{},r.rank),h('td',{},r.name),h('td',{class:'r'},r.score))))}
+function tb(rows,my){return h('table',{},rows.map(r=>h('tr',{style:my!=null&&r.idx===my?'font-weight:700;color:var(--accent)':''},h('td',{},r.rank),h('td',{},r.name),h('td',{class:'r muted'},r.members+(r.members===1?' player':' players')),h('td',{class:'r'},r.score))))}
+function rcount(s){return s.restart_in_ms==null?null:h('p',{class:'muted'},'New round in ',h('span',{id:'rcount'},Math.ceil(s.restart_in_ms/1000)),'s')}
+function render(){const s=S;$app.textContent='';
+ if(s.phase==='lobby'){return $app.append(h('h1',{class:'center'},'🎄 '+s.title),h('div',{class:'row2'},
+  h('div',{class:'center'},h('img',{class:'qr',src:'/qr.svg'}),h('p',{},'Scan to join with your phone')),
+  h('div',{},h('h2',{},s.player_count+' players'),s.team_board?h('p',{class:'muted'},s.team_board.map(t=>t.name+': '+t.members).join(' · ')):null,s.names.map(n=>h('span',{class:'pill'},n)))))}
+ if(s.phase==='finished'){const top=s.leaderboard.slice(0,10);return $app.append(h('h1',{class:'center'},'🏆 Final results'),(c=>c&&(c.className='center muted',c))(rcount(s)),s.team_board?h('div',{class:'card'},h('h3',{},'Teams'),tb(s.team_board)):null,h('div',{class:'card'},lb(top)))}
+ const q=s.question,rv=s.reveal;
+ $app.append(h('div',{class:'muted'},'Question '+(s.q_index+1)+' / '+s.total+(q.topic?' · '+q.topic:'')+' · '+q.points+' pts'),h('h2',{},q.text));
+ if(s.phase==='question')$app.append(h('div',{class:'timer'},h('div',{id:'tbar'})),h('p',{class:'muted'},s.answered+' / '+s.player_count+' answered'));
+ const max=rv?Math.max(1,...rv.counts):1,grid=h('div',{class:'grid'});
+ q.options.forEach((o,i)=>{let cls='opt c'+i;if(rv)cls+=i===rv.correct?' right':' dim';
+  grid.append(h('div',{class:cls},rv?h('div',{class:'bar',style:'width:'+rv.counts[i]/max*100+'%'}):null,h('span',{class:'k'},L[i]),o,rv?h('span',{class:'n'},rv.counts[i]):null))});
+ $app.append(grid);
+ if(rv)$app.append(rv.note?h('p',{class:'muted'},'💡 '+rv.note):null,s.team_board?h('div',{class:'card'},h('h3',{},'Teams'),tb(s.team_board)):null,h('div',{class:'card'},h('h3',{},'Leaderboard'),lb(s.leaderboard.slice(0,5))))}
+async function poll(){try{const s=await (await fetch('/api/state')).json();S=s;
+ if(s.restart_in_ms!=null)restartAt=performance.now()+s.restart_in_ms;
+ if(s.phase==='question'){deadline=performance.now()+s.time_left_ms;limit=s.question.time_limit_ms}
+ const sg=JSON.stringify([s.phase,s.q_index,s.answered,s.player_count,s.leaderboard,s.team_board]);if(sg!==sig){sig=sg;render()}}catch(e){}}
+setInterval(poll,1000);poll();
+setInterval(()=>{const r=document.getElementById('rcount');if(r&&restartAt)r.textContent=Math.max(0,Math.ceil((restartAt-performance.now())/1000));const b=document.getElementById('tbar');if(b)b.style.width=Math.max(0,(deadline-performance.now())/limit*100)+'%'},100);
+</script></body></html>

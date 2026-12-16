@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pubquiz Host</title><link rel="stylesheet" href="/style.css"></head><body><div class="wrap" id="app"></div>
+<script>
+const $app=document.getElementById('app'),L='ABCDEF';
+let key=new URLSearchParams(location.search).get('key');try{if(key)localStorage.setItem('pq_host',key);else key=localStorage.getItem('pq_host')}catch(e){}
+let S=null,sig='',busy=false;
+function h(t,a,...c){const e=document.createElement(t);for(const k in a||{}){if(k==='class')e.className=a[k];else if(k.startsWith('on'))e[k]=a[k];else e.setAttribute(k,a[k])}
+ for(const x of c.flat())if(x!=null)e.append(x.nodeType?x:document.createTextNode(x));return e}
+async function act(a,body){if(busy)return;busy=true;try{const r=await fetch('/api/host/'+a,{method:'POST',headers:{'Content-Type':'application/json','X-Host-Key':key},body:JSON.stringify(body||{})});
+ if(!r.ok)alert((await r.json()).error)}finally{busy=false;poll()}}
+function render(){const s=S;$app.textContent='';
+ $app.append(h('h1',{},'🎛️ Host: '+s.title),h('p',{class:'muted'},'Players: '+s.join_url+'/ · Projector: '+s.join_url+'/screen'));
+ const q=s.question,lastQ=s.q_index+1>=s.total;
+ const next=h('div',{class:'card'});
+ if(s.phase==='lobby')next.append(h('p',{},s.player_count+' players joined'),h('button',{onclick:()=>act('start')},'▶ Start quiz'));
+ if(s.phase==='question')next.append(h('div',{class:'muted'},'Question '+(s.q_index+1)+'/'+s.total+(q.topic?' · '+q.topic:'')+' · '+s.answered+'/'+s.player_count+' answered · '+Math.ceil(s.time_left_ms/1000)+'s left'),h('h2',{},q.text),
+   ...q.options.map((o,i)=>h('div',{class:'opt c'+i+(i===s.correct?' right':'')},h('span',{class:'k'},L[i]),o)),h('button',{onclick:()=>act('reveal')},'👁 Reveal answer'));
+ if(s.phase==='reveal')next.append(h('div',{class:'muted'},'Answer revealed · Q'+(s.q_index+1)+'/'+s.total),h('h2',{},q.text),h('p',{},'Correct: '+L[s.reveal.correct]+' — '+q.options[s.reveal.correct]),h('button',{onclick:()=>act('next')},lastQ?'🏁 Finish quiz':'⏭ Next question'));
+ if(s.phase==='finished')next.append(h('h2',{},'Quiz finished 🏆'),h('p',{class:'muted'},'Final results are on the projector.'));
+ $app.append(next);
+ const pl=h('div',{class:'card'},h('h3',{},'Players ('+s.players.length+')'),
+  h('table',{},s.players.map(p=>h('tr',{},h('td',{},p.answered&&s.phase==='question'?'✅':''),h('td',{},p.name),h('td',{class:'muted'},p.team!=null&&s.teams?s.teams[p.team]:''),h('td',{class:'r'},p.score),
+   h('td',{class:'r'},h('button',{class:'sec',onclick:()=>{if(confirm('Kick '+p.name+'?'))act('kick',{id:p.id})}},'✕'))))));
+ if(s.team_board)$app.append(h('div',{class:'card'},h('h3',{},'Teams'),h('table',{},s.team_board.map(t=>h('tr',{},h('td',{},t.rank),h('td',{},t.name),h('td',{class:'r muted'},t.members+' players'),h('td',{class:'r'},t.score))))));
+ $app.append(pl,h('button',{class:'danger',onclick:()=>{if(confirm('Reset the whole game? All players and scores are deleted.'))act('reset')}},'Reset game'))}
+async function poll(){try{const r=await fetch('/api/host/state',{headers:{'X-Host-Key':key||''}});
+ if(r.status===401){$app.textContent='Bad or missing host key. Open the host URL printed in the server console.';return}
+ S=await r.json();const sg=JSON.stringify([S.phase,S.q_index,S.answered,S.players,S.team_board,S.time_left_ms>>10]);if(sg!==sig){sig=sg;render()}}catch(e){}}
+setInterval(poll,1000);poll();
+</script></body></html>

@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pubquiz</title><link rel="stylesheet" href="/style.css"></head><body><div class="wrap" id="app"></div>
+<script>
+const $app=document.getElementById('app'),L='ABCDEF';
+let token=null,name=null;try{token=localStorage.getItem('pq_token');name=localStorage.getItem('pq_name')}catch(e){}
+let S=null,sig='',deadline=0,limit=1,restartAt=0,team=null;
+function h(t,a,...c){const e=document.createElement(t);for(const k in a||{}){if(k==='class')e.className=a[k];else if(k.startsWith('on'))e[k]=a[k];else e.setAttribute(k,a[k])}
+ for(const x of c.flat())if(x!=null)e.append(x.nodeType?x:document.createTextNode(x));return e}
+async function api(p,body){const r=await fetch(p,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{});
+ const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||r.statusText);return j}
+function joinView(msg){
+ const T=(S&&S.teams)||[];
+ const i=h('input',{placeholder:'Your name',maxlength:24,autocomplete:'off',value:name||''}),e=h('div',{class:'err'},msg||'');
+ const tr=T.length?h('div',{class:'teams'},h('p',{class:'muted'},'Pick your team'),T.map((n,k)=>{const b=h('button',{class:'sec',onclick:()=>{team=k;[...tr.querySelectorAll('button')].forEach((x,j)=>x.style.outline=j===k?'3px solid var(--accent)':'')}},n);return b})):null;
+ const go=async()=>{try{const j=await api('/api/join',{name:i.value,token,team});token=j.token;name=j.name;
+   try{localStorage.setItem('pq_token',token);localStorage.setItem('pq_name',name)}catch(_){}sig='';poll()}catch(x){e.textContent=x.message}};
+ i.onkeydown=ev=>{if(ev.key==='Enter')go()};
+ return h('div',{class:'card center'},h('h1',{},'🎄 '+(S?S.title:'Pubquiz')),h('p',{class:'muted'},'Pick a name to join the quiz'),i,tr,e,h('button',{onclick:go},'Join'))}
+function tb(rows,my){return h('table',{},rows.map(r=>h('tr',{style:my!=null&&r.idx===my?'font-weight:700;color:var(--accent)':''},h('td',{},r.rank),h('td',{},r.name),h('td',{class:'r muted'},r.members+(r.members===1?' player':' players')),h('td',{class:'r'},r.score))))}
+function rcount(s){return s.restart_in_ms==null?null:h('p',{class:'muted'},'New round in ',h('span',{id:'rcount'},Math.ceil(s.restart_in_ms/1000)),'s')}
+
+function lb(rows,me){return h('table',{},rows.map(r=>h('tr',{style:me&&r.name===me?'font-weight:700;color:var(--accent)':''},h('td',{},r.rank),h('td',{},r.name),h('td',{class:'r'},r.score))))}
+function render(){
+ const s=S;$app.textContent='';
+ if(!token||!s.me){return $app.append(joinView())}
+ const me=s.me;
+ $app.append(h('div',{class:'muted center'},me.name+(s.teams&&me.team!=null?' ('+s.teams[me.team]+')':'')+' · '+me.score+' pts'+(s.phase!=='lobby'?' · rank '+me.rank:'')));
+ if(s.phase==='lobby')return $app.append(h('div',{class:'card center'},h('h2',{},"You're in! 🎅"),h('p',{class:'muted'},(s.auto?'Start when everyone is in':'Waiting for the host to start')+'… ('+s.player_count+' joined)'),s.auto?h('button',{onclick:async()=>{try{await api('/api/start',{token});poll()}catch(x){alert(x.message)}}},'▶ Start quiz'):null));
+ if(s.phase==='finished')return $app.append(h('div',{class:'card center'},h('h2',{},'Final result'),h('div',{class:'big'},'#'+me.rank),h('p',{},me.score+' points'),rcount(s)),s.team_board?h('div',{class:'card'},h('h3',{},'Teams'),tb(s.team_board,me.team)):null,h('div',{class:'card'},lb(s.leaderboard,me.name)));
+ const q=s.question,rv=s.reveal;
+ $app.append(h('div',{class:'muted center'},'Question '+(s.q_index+1)+' / '+s.total+(s.question&&s.question.topic?' · '+s.question.topic:'')),h('h2',{class:'center'},q.text));
+ if(s.phase==='question')$app.append(h('div',{class:'timer'},h('div',{id:'tbar'})));
+ q.options.forEach((o,i)=>{
+  let cls='opt c'+i;if(me.answer===i)cls+=' sel';
+  if(rv){if(i===rv.correct)cls+=' right';else if(me.answer!==i)cls+=' dim'}
+  const b=h('button',{class:cls},h('span',{class:'k'},L[i]),o);
+  if(s.phase==='question'&&!s.closed)b.onclick=async()=>{try{await api('/api/answer',{token,choice:i});me.answer=i;sig='';poll()}catch(x){alert(x.message)}};
+  else b.disabled=true;
+  $app.append(b)});
+ if(s.phase==='question')$app.append(h('p',{class:'center muted'},s.closed?"Time's up! Waiting for the answer…":me.answer==null?'Tap your answer!':'Answer locked in — you can still change it'));
+ if(rv){$app.append(h('div',{class:'card center'},h('h2',{},me.answer==null?'No answer 😴':me.correct?'Correct! 🎉':'Wrong 😬'),rv.note?h('p',{class:'muted'},rv.note):null,h('p',{},me.score+' points · rank '+me.rank)),s.team_board?h('div',{class:'card'},h('h3',{},'Teams'),tb(s.team_board,me.team)):null,h('div',{class:'card'},h('h3',{},'Top 10'),lb(s.leaderboard,me.name)))}
+}
+async function poll(){
+ try{const s=await api('/api/state'+(token?'?token='+encodeURIComponent(token):''));S=s;
+  if(token&&!s.me){token=null;try{localStorage.removeItem('pq_token')}catch(_){}}
+  if(s.restart_in_ms!=null)restartAt=performance.now()+s.restart_in_ms;
+  if(s.phase==='question'){deadline=performance.now()+s.time_left_ms;limit=s.question.time_limit_ms}
+  const sg=JSON.stringify([s.phase,s.q_index,s.me&&s.me.answer,s.closed,s.me&&s.me.score,s.player_count,!!s.me,s.leaderboard&&s.leaderboard.length,s.team_board]);
+  if(sg!==sig){sig=sg;
+    const act=document.activeElement;if(!(act&&act.tagName==='INPUT'&&!s.me&&!token))render()}
+ }catch(e){}
+}
+setInterval(poll,1000);poll();
+setInterval(()=>{const r=document.getElementById('rcount');if(r&&restartAt)r.textContent=Math.max(0,Math.ceil((restartAt-performance.now())/1000));const b=document.getElementById('tbar');if(b)b.style.width=Math.max(0,(deadline-performance.now())/limit*100)+'%';
+ if(S&&S.phase==='question'&&!S.closed&&deadline-performance.now()<=0){S.closed=true;sig='';poll()}},100);
+</script></body></html>
