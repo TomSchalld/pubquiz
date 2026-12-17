@@ -7,15 +7,16 @@ let S=null,sig='',deadline=0,limit=1,restartAt=0,team=null;
 function h(t,a,...c){const e=document.createElement(t);for(const k in a||{}){if(k==='class')e.className=a[k];else if(k.startsWith('on'))e[k]=a[k];else e.setAttribute(k,a[k])}
  for(const x of c.flat())if(x!=null)e.append(x.nodeType?x:document.createTextNode(x));return e}
 async function api(p,body){const r=await fetch(p,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{});
- const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||r.statusText);return j}
+ const j=await r.json().catch(()=>({}));if(!r.ok){const x=new Error(j.error||r.statusText);x.data=j;throw x}return j}
 function joinView(msg){
  const T=(S&&S.teams)||[];
- const i=h('input',{placeholder:'Your name',maxlength:24,autocomplete:'off',value:name||''}),e=h('div',{class:'err'},msg||'');
+ const rc=h('div',{}),i=h('input',{placeholder:'Your name',maxlength:24,autocomplete:'off',value:name||''}),e=h('div',{class:'err'},msg||'');
  const tr=T.length?h('div',{class:'teams'},h('p',{class:'muted'},'Pick your team'),T.map((n,k)=>{const b=h('button',{class:'sec',onclick:()=>{team=k;[...tr.querySelectorAll('button')].forEach((x,j)=>x.style.outline=j===k?'3px solid var(--accent)':'')}},n);return b})):null;
- const go=async()=>{try{const j=await api('/api/join',{name:i.value,token,team});token=j.token;name=j.name;
-   try{localStorage.setItem('pq_token',token);localStorage.setItem('pq_name',name)}catch(_){}sig='';poll()}catch(x){e.textContent=x.message}};
+ const go=async(reclaim)=>{try{const j=await api('/api/join',{name:i.value,token,team,reclaim:reclaim===true});token=j.token;name=j.name;
+   try{localStorage.setItem('pq_token',token);localStorage.setItem('pq_name',name)}catch(_){}sig='';poll()}
+  catch(x){e.textContent=x.message;rc.textContent='';if(x.data&&x.data.can_reclaim)rc.append(h('button',{class:'sec',onclick:()=>go(true)},"That's me - take my name back"))}};
  i.onkeydown=ev=>{if(ev.key==='Enter')go()};
- return h('div',{class:'card center'},h('h1',{},'🎄 '+(S?S.title:'Pubquiz')),h('p',{class:'muted'},'Pick a name to join the quiz'),i,tr,e,h('button',{onclick:go},'Join'))}
+ return h('div',{class:'card center'},h('h1',{},'🎄 '+(S?S.title:'Pubquiz')),h('p',{class:'muted'},'Pick a name to join the quiz'),i,tr,e,rc,h('button',{onclick:()=>go()},'Join'))}
 function tb(rows,my){return h('table',{},rows.map(r=>h('tr',{style:my!=null&&r.idx===my?'font-weight:700;color:var(--accent)':''},h('td',{},r.rank),h('td',{},r.name),h('td',{class:'r muted'},r.members+(r.members===1?' player':' players')),h('td',{class:'r'},r.score))))}
 function rcount(s){return s.restart_in_ms==null?null:h('p',{class:'muted'},'New round in ',h('span',{id:'rcount'},Math.ceil(s.restart_in_ms/1000)),'s')}
 
