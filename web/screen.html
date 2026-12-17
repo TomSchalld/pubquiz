@@ -1,29 +1,36 @@
 <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pubquiz Screen</title><link rel="stylesheet" href="/style.css"></head><body class="screen"><div class="wrap" id="app"></div>
 <script>
-const $app=document.getElementById('app'),L='ABCDEF';let S=null,sig='',deadline=0,limit=1,restartAt=0;
+const $app=document.getElementById('app'),ap=(...c)=>$app.append(...c.filter(x=>x!=null)),L='ABCDEF';let S=null,sig='',deadline=0,limit=1,restartAt=0,startAt=0,nextAt=0,goAt=0;
 function h(t,a,...c){const e=document.createElement(t);for(const k in a||{}){if(k==='class')e.className=a[k];else e.setAttribute(k,a[k])}
  for(const x of c.flat())if(x!=null)e.append(x.nodeType?x:document.createTextNode(x));return e}
 function lb(rows){return h('table',{},rows.map(r=>h('tr',{},h('td',{},r.rank),h('td',{},r.name),h('td',{class:'r'},r.score))))}
 function tb(rows,my){return h('table',{},rows.map(r=>h('tr',{style:my!=null&&r.idx===my?'font-weight:700;color:var(--accent)':''},h('td',{},r.rank),h('td',{},r.name),h('td',{class:'r muted'},r.members+(r.members===1?' player':' players')),h('td',{class:'r'},r.score))))}
 function rcount(s){return s.restart_in_ms==null?null:h('p',{class:'muted'},'New round in ',h('span',{id:'rcount'},Math.ceil(s.restart_in_ms/1000)),'s')}
+function ready(ms){return ms>2000?'Ready…':ms>1000?'Set…':'GO! 🚀'}
+function getready(s){return h('div',{class:'card center'},h('p',{class:'muted'},'Get ready!'),h('div',{class:'big',id:'ready'},ready(s.starts_in_ms)))}
+function nextc(s){return s.auto&&s.next_in_ms!=null?h('p',{class:'muted center'},(s.q_index+1>=s.total?'Final results in ':'Next question in '),h('span',{id:'ncount'},Math.ceil(s.next_in_ms/1000)),'s'):null}
+function startc(s){return s.start_in_ms!=null?h('p',{class:'muted center'},'Quiz starts in ',h('span',{id:'scount'},Math.ceil(s.start_in_ms/1000)),'s — the countdown restarts whenever someone joins'):null}
 function render(){const s=S;$app.textContent='';
- if(s.phase==='lobby'){return $app.append(h('h1',{class:'center'},'🎄 '+s.title),h('div',{class:'row2'},
+ if(s.phase==='lobby'){return ap(h('h1',{class:'center'},'🎄 '+s.title),h('div',{class:'row2'},
   h('div',{class:'center'},h('img',{class:'qr',src:'/qr.svg'}),h('p',{},'Scan to join with your phone')),
-  h('div',{},h('h2',{},s.player_count+' players'),s.team_board?h('p',{class:'muted'},s.team_board.map(t=>t.name+': '+t.members).join(' · ')):null,s.names.map(n=>h('span',{class:'pill'},n)))))}
- if(s.phase==='finished'){const top=s.leaderboard.slice(0,10);return $app.append(h('h1',{class:'center'},'🏆 Final results'),(c=>c&&(c.className='center muted',c))(rcount(s)),s.team_board?h('div',{class:'card'},h('h3',{},'Teams'),tb(s.team_board)):null,h('div',{class:'card'},lb(top)))}
+  h('div',{},h('h2',{},s.player_count+' players'),s.team_board?h('p',{class:'muted'},s.team_board.map(t=>t.name+': '+t.members).join(' · ')):null,startc(s),s.names.map(n=>h('span',{class:'pill'},n)))))}
+ if(s.phase==='finished'){const top=s.leaderboard.slice(0,10);return ap(h('h1',{class:'center'},'🏆 Final results'),(c=>c&&(c.className='center muted',c))(rcount(s)),s.team_board?h('div',{class:'card'},h('h3',{},'Teams'),tb(s.team_board)):null,h('div',{class:'card'},lb(top)))}
+ if(s.starts_in_ms!=null)return ap(h('h1',{class:'center'},'🎄 '+s.title),getready(s));
  const q=s.question,rv=s.reveal;
- $app.append(h('div',{class:'muted'},'Question '+(s.q_index+1)+' / '+s.total+(q.topic?' · '+q.topic:'')+' · '+q.points+' pts'),h('h2',{},q.text));
- if(s.phase==='question')$app.append(h('div',{class:'timer'},h('div',{id:'tbar'})),h('p',{class:'muted'},s.answered+' / '+s.player_count+' answered'));
+ ap(h('div',{class:'muted'},'Question '+(s.q_index+1)+' / '+s.total+(q.topic?' · '+q.topic:'')+' · '+q.points+' pts'),h('h2',{},q.text));
+ if(s.phase==='question')ap(h('div',{class:'timer'},h('div',{id:'tbar'})),h('p',{class:'muted'},s.answered+' / '+s.player_count+' answered'));
  const max=rv?Math.max(1,...rv.counts):1,grid=h('div',{class:'grid'});
  q.options.forEach((o,i)=>{let cls='opt c'+i;if(rv)cls+=i===rv.correct?' right':' dim';
   grid.append(h('div',{class:cls},rv?h('div',{class:'bar',style:'width:'+rv.counts[i]/max*100+'%'}):null,h('span',{class:'k'},L[i]),o,rv?h('span',{class:'n'},rv.counts[i]):null))});
- $app.append(grid);
- if(rv)$app.append(rv.note?h('p',{class:'muted'},'💡 '+rv.note):null,s.team_board?h('div',{class:'card'},h('h3',{},'Teams'),tb(s.team_board)):null,h('div',{class:'card'},h('h3',{},'Leaderboard'),lb(s.leaderboard.slice(0,5))))}
+ ap(grid);
+ if(rv)ap(nextc(s),rv.note?h('p',{class:'muted'},'💡 '+rv.note):null,s.team_board?h('div',{class:'card'},h('h3',{},'Teams'),tb(s.team_board)):null,h('div',{class:'card'},h('h3',{},'Leaderboard'),lb(s.leaderboard.slice(0,5))))}
 async function poll(){try{const s=await (await fetch('/api/state')).json();S=s;
  if(s.restart_in_ms!=null)restartAt=performance.now()+s.restart_in_ms;
+ startAt=s.start_in_ms!=null?performance.now()+s.start_in_ms:0;nextAt=s.next_in_ms!=null?performance.now()+s.next_in_ms:0;goAt=s.starts_in_ms!=null?performance.now()+s.starts_in_ms:0;
  if(s.phase==='question'){deadline=performance.now()+s.time_left_ms;limit=s.question.time_limit_ms}
- const sg=JSON.stringify([s.phase,s.q_index,s.answered,s.player_count,s.leaderboard,s.team_board]);if(sg!==sig){sig=sg;render()}}catch(e){}}
+ const sg=JSON.stringify([s.phase,s.q_index,s.answered,s.player_count,s.starts_in_ms!=null,s.start_in_ms!=null,s.leaderboard,s.team_board]);if(sg!==sig){sig=sg;render()}}catch(e){}}
 setInterval(poll,1000);poll();
-setInterval(()=>{const r=document.getElementById('rcount');if(r&&restartAt)r.textContent=Math.max(0,Math.ceil((restartAt-performance.now())/1000));const b=document.getElementById('tbar');if(b)b.style.width=Math.max(0,(deadline-performance.now())/limit*100)+'%'},100);
+setInterval(()=>{const sc=document.getElementById('scount');if(sc&&startAt)sc.textContent=Math.max(0,Math.ceil((startAt-performance.now())/1000));const nc=document.getElementById('ncount');if(nc&&nextAt)nc.textContent=Math.max(0,Math.ceil((nextAt-performance.now())/1000));const rd=document.getElementById('ready');if(rd&&goAt){const m=goAt-performance.now();rd.textContent=ready(m);if(m<=-300){goAt=0;sig='';poll()}}
+const r=document.getElementById('rcount');if(r&&restartAt)r.textContent=Math.max(0,Math.ceil((restartAt-performance.now())/1000));const b=document.getElementById('tbar');if(b)b.style.width=Math.max(0,(deadline-performance.now())/limit*100)+'%'},100);
 </script></body></html>

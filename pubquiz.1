@@ -37,10 +37,13 @@ Password for the host page (default: random, printed at start).
 Address encoded in the join QR code.
 .TP
 .B \-\-auto
-Hostless mode: any player presses Start; questions reveal and advance by timer or when everyone has answered.
+Hostless mode: the quiz starts by itself (see \fB\-\-autostart\fR); questions reveal and advance by timer or when everyone has answered.
 .TP
 .BI \-\-pause " SECS"
 Auto mode: how long each answer is shown (default 10).
+.TP
+.BI \-\-autostart " SECS"
+Auto mode: the quiz starts SECS seconds after the last player joined; every new join restarts the countdown (default 30). 0 removes the countdown and lets any player press Start. A 4 second Ready/Set/Go precedes the first question.
 .TP
 .BI \-\-restart " SECS"
 Auto mode: countdown after the final result before a new round starts with the same players (default 60, 0 disables).

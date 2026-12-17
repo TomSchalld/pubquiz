@@ -11,7 +11,7 @@ use serde::Deserialize;
 use serde_json::{json, Value};
 use std::{
     collections::HashMap,
-    sync::{Arc, Mutex, RwLock},
+    sync::{atomic::{AtomicI64, Ordering}, Arc, Mutex, RwLock},
     time::{Duration, Instant, SystemTime, UNIX_EPOCH},
 };
 
@@ -89,6 +89,9 @@ struct App {
     auto: bool,
     pause_ms: i64,
     restart_ms: i64,
+    autostart_ms: i64,
+    lead_ms: i64,
+    last_join: AtomicI64,
     teams: Vec<String>,
 }
 
@@ -257,6 +260,7 @@ fn build_state(app: &App, token: Option<&str>, host: bool) -> Result<Value, rusq
         "player_count": rows.len(),
         "server_ms": now,
         "auto": app.auto,
+        "autostart": app.auto && app.autostart_ms > 0,
         "teams": app.teams,
     });
     if !app.teams.is_empty() {
@@ -265,8 +269,14 @@ fn build_state(app: &App, token: Option<&str>, host: bool) -> Result<Value, rusq
 
     if in_q {
         let q = &quiz.questions[g.q];
-        let left = (g.started_ms + quiz.limit_ms(g.q) - now).max(0);
+        let left = (g.started_ms + quiz.limit_ms(g.q) - now).clamp(0, quiz.limit_ms(g.q));
+        let get_ready = g.phase == "question" && g.started_ms > now;
+        if get_ready {
+            st["starts_in_ms"] = json!(g.started_ms - now);
+        }
+        if !get_ready || host {
         st["question"] = json!({ "text": q.text, "topic": q.topic, "options": q.options, "points": quiz.pts(g.q), "time_limit_ms": quiz.limit_ms(g.q) });
+        }
         st["time_left_ms"] = json!(if g.phase == "question" { left } else { 0 });
         st["closed"] = json!(g.phase != "question" || left == 0);
         let answered: i64 = c.query_row("SELECT COUNT(*) FROM answers WHERE q_index=?1", [g.q as i64], |r| r.get(0))?;
@@ -299,6 +309,9 @@ fn build_state(app: &App, token: Option<&str>, host: bool) -> Result<Value, rusq
     }
     if g.phase == "lobby" {
         st["names"] = json!(rows.iter().map(|r| r.name.clone()).collect::<Vec<_>>());
+        if app.auto && app.autostart_ms > 0 && !rows.is_empty() {
+            st["start_in_ms"] = json!((app.last_join.load(Ordering::Relaxed) + app.autostart_ms - now).max(0));
+        }
     }
 
     if let Some(tok) = token {
@@ -410,6 +423,7 @@ async fn join(State(app): State<Shared>, Json(req): Json<JoinReq>) -> Res {
     match c.execute("INSERT INTO players(token,name,created_ms,team) VALUES(?1,?2,?3,?4)", params![token, name, now_ms(), team]) {
         Ok(_) => {
             app.touch(&token);
+            app.last_join.store(now_ms(), Ordering::Relaxed);
             Ok(Json(json!({ "token": token, "name": name })))
         }
         Err(rusqlite::Error::SqliteFailure(e, _)) if e.code == rusqlite::ErrorCode::ConstraintViolation => {
@@ -441,6 +455,9 @@ async fn answer(State(app): State<Shared>, Json(req): Json<AnswerReq>) -> Res {
     }
     let now = now_ms();
     let limit = quiz.limit_ms(g.q);
+    if now < g.started_ms {
+        return Err(err(StatusCode::CONFLICT, "Get ready, the question hasn't started yet"));
+    }
     if now > g.started_ms + limit + 1000 {
         return Err(err(StatusCode::CONFLICT, "Too late!"));
     }
@@ -473,8 +490,8 @@ struct KickReq {
 }
 
 async fn player_start(State(app): State<Shared>, Json(req): Json<StartReq>) -> Res {
-    if !app.auto {
-        return Err(err(StatusCode::FORBIDDEN, "Only the host can start the quiz"));
+    if !app.auto || app.autostart_ms > 0 {
+        return Err(err(StatusCode::FORBIDDEN, "The quiz starts by itself once the countdown ends"));
     }
     let c = app.db.lock().unwrap();
     let known: Option<i64> = c.query_row("SELECT id FROM players WHERE token=?1", [&req.token], |r| r.get(0)).optional().map_err(internal)?;
@@ -486,7 +503,7 @@ async fn player_start(State(app): State<Shared>, Json(req): Json<StartReq>) -> R
     if g.phase != "lobby" {
         return Err(err(StatusCode::CONFLICT, "Quiz already started"));
     }
-    save_game(&c, &Game { phase: "question".into(), q: 0, started_ms: now_ms() }).map_err(internal)?;
+    save_game(&c, &Game { phase: "question".into(), q: 0, started_ms: now_ms() + app.lead_ms }).map_err(internal)?;
     Ok(Json(json!({ "ok": true })))
 }
 
@@ -510,7 +527,7 @@ fn tick(app: &App) -> rusqlite::Result<()> {
             }
             drop(st);
             let over = now >= g.started_ms + quiz.limit_ms(g.q) + 1000;
-            if over || (any_active && answered >= players) {
+            if now >= g.started_ms && (over || (any_active && answered >= players)) {
                 g.phase = "reveal".into();
                 kv_set(&c, "revealed_ms", &now.to_string())?;
                 save_game(&c, &g)?;
@@ -539,7 +556,23 @@ fn tick(app: &App) -> rusqlite::Result<()> {
                 // new round: keep the players, wipe the answers, back to the lobby
                 c.execute_batch("DELETE FROM answers;")?;
                 app.reroll(&c);
+                app.last_join.store(now, Ordering::Relaxed);
                 save_game(&c, &Game { phase: "lobby".into(), q: 0, started_ms: 0 })?;
+            }
+        }
+        "lobby" if app.auto && app.autostart_ms > 0 => {
+            // start once nobody has joined for `autostart` seconds (each join restarts the countdown)
+            let n: i64 = c.query_row("SELECT COUNT(*) FROM players", [], |r| r.get(0))?;
+            if n > 0 && now >= app.last_join.load(Ordering::Relaxed) + app.autostart_ms {
+                let mut st = c.prepare("SELECT token FROM players")?;
+                let toks: Vec<String> = st.query_map([], |r| r.get(0))?.collect::<Result<_, _>>()?;
+                drop(st);
+                if toks.iter().any(|t| app.is_active(t)) {
+                    save_game(&c, &Game { phase: "question".into(), q: 0, started_ms: now + app.lead_ms })?;
+                } else {
+                    // everyone has left: wait again
+                    app.last_join.store(now, Ordering::Relaxed);
+                }
             }
         }
         _ => {}
@@ -666,6 +699,8 @@ OPTIONS:
     --public-url URL    Address shown in the QR code, e.g. http://192.168.1.20:8080
     --auto              Hostless mode: any player presses Start, questions advance by timer
     --pause SECS        Auto mode: seconds to show each answer (default 10)
+    --autostart SECS    Auto mode: start the quiz SECS after the last player joined (default 30;
+                        every new join restarts the countdown; 0 = players press Start instead)
     --restart SECS      Auto mode: seconds after the final result before a new round
                         (default 60, 0 = never)
     --teams N|NAMES     Enable teams: N (2-8) default names, or a comma list \"Red,Blue,Green\"
@@ -688,6 +723,7 @@ async fn main() {
     let (mut host_key, mut public_url) = (None::<String>, None::<String>);
     let (mut auto, mut pause_s) = (false, 10i64);
     let mut restart_s = 60i64;
+    let mut autostart_s = 30i64;
     let mut teams: Vec<String> = Vec::new();
     let mut args = std::env::args().skip(1);
     while let Some(a) = args.next() {
@@ -714,6 +750,7 @@ async fn main() {
                     std::process::exit(2);
                 }
             }
+            "--autostart" => autostart_s = val().parse().unwrap_or_else(|_| usage()),
             "--restart" => restart_s = val().parse().unwrap_or_else(|_| usage()),
             "--pause" => pause_s = val().parse().unwrap_or_else(|_| usage()),
             "-h" | "--help" => {
@@ -765,7 +802,7 @@ async fn main() {
 
     let host_key = host_key.unwrap_or_else(|| rand::thread_rng().sample_iter(&Alphanumeric).take(8).map(char::from).collect());
     let base = public_url.unwrap_or_else(|| format!("http://{}:{}", lan_ip(), port)).trim_end_matches('/').to_string();
-    let app = Arc::new(App { quiz: RwLock::new(Arc::new(quiz)), bank: bank_src, seen: Mutex::new(HashMap::new()), db: Mutex::new(db), host_key: host_key.clone(), join_url: base.clone(), auto, pause_ms: pause_s * 1000, restart_ms: restart_s * 1000, teams });
+    let app = Arc::new(App { quiz: RwLock::new(Arc::new(quiz)), bank: bank_src, seen: Mutex::new(HashMap::new()), db: Mutex::new(db), host_key: host_key.clone(), join_url: base.clone(), auto, pause_ms: pause_s * 1000, restart_ms: restart_s * 1000, autostart_ms: autostart_s * 1000, lead_ms: if auto { 4000 } else { 0 }, last_join: AtomicI64::new(now_ms()), teams });
     if auto {
         let a = app.clone();
         tokio::spawn(async move {
@@ -794,7 +831,7 @@ async fn main() {
     println!("   Players join : {base}/");
     println!("   Projector    : {base}/screen");
     if auto {
-        println!("   AUTO MODE    : any player can press Start; questions advance by themselves ({pause_s}s pause after each answer)");
+        println!("   AUTO MODE    : starts {autostart_s}s after the last player joined (0 = any player presses Start); questions advance by themselves ({pause_s}s pause after each answer)");
     }
     println!("   HOST CONTROLS: {base}/host?key={host_key}\n");
 

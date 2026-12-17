@@ -54,7 +54,7 @@ Lobby → Start → (question → Reveal → Next)… → Finish. Game state liv
 
 `cargo build --release` natively, or `./build-all.sh` to cross-compile for Linux/macOS/Windows (needs zig + cargo-zigbuild).
 
-In `--auto` mode, a minute after the final results (`--restart SECS`, 0 disables) the quiz returns to the lobby with the same players and wiped scores, ready for another round (same questions; restart the binary on a fresh DB for a new draw).
+In `--auto` mode the quiz starts by itself `--autostart SECS` (default 30) after the last player joined (each join restarts the countdown; `0` = a Start button instead), with a Ready/Set/Go before question 1, and players/screen count down to the next question. A minute after the final results (`--restart SECS`, 0 disables) the quiz returns to the lobby with the same players and wiped scores, ready for another round (same questions; restart the binary on a fresh DB for a new draw).
 
 ## Teams (optional)
 
