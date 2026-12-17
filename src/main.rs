@@ -11,8 +11,8 @@ use serde::Deserialize;
 use serde_json::{json, Value};
 use std::{
     collections::HashMap,
-    sync::{Arc, Mutex},
-    time::{SystemTime, UNIX_EPOCH},
+    sync::{Arc, Mutex, RwLock},
+    time::{Duration, Instant, SystemTime, UNIX_EPOCH},
 };
 
 const DEFAULT_QUIZ: &str = include_str!("../quiz.json");
@@ -78,7 +78,11 @@ impl Quiz {
 // ---------- app state ----------
 
 struct App {
-    quiz: Quiz,
+    quiz: RwLock<Arc<Quiz>>,
+    /// full question bank + draw size; None when a fixed quiz file is used
+    bank: Option<(Quiz, usize)>,
+    /// last time each player token was seen (in memory; empty after a restart)
+    seen: Mutex<HashMap<String, Instant>>,
     db: Mutex<Connection>,
     host_key: String,
     join_url: String,
@@ -88,7 +92,32 @@ struct App {
     teams: Vec<String>,
 }
 
+impl App {
+    fn quiz(&self) -> Arc<Quiz> {
+        self.quiz.read().unwrap().clone()
+    }
+    fn touch(&self, token: &str) {
+        self.seen.lock().unwrap().insert(token.to_string(), Instant::now());
+    }
+    fn is_active(&self, token: &str) -> bool {
+        self.seen.lock().unwrap().get(token).is_some_and(|t| t.elapsed() < ACTIVE_FOR)
+    }
+    /// Draw a fresh set of questions from the bank (avoiding the previous set if the bank is big enough).
+    /// Caller holds the db lock. No-op for fixed quizzes.
+    fn reroll(&self, c: &Connection) {
+        let Some((bank, n)) = &self.bank else { return };
+        let prev: Vec<usize> = kv_get(c, "selection").map(|v| v.split(',').filter_map(|x| x.parse().ok()).collect()).unwrap_or_default();
+        let sel = pick_questions(&bank.questions, *n, &prev);
+        let _ = kv_set(c, "selection", &sel.iter().map(|i| i.to_string()).collect::<Vec<_>>().join(","));
+        let mut q = bank.clone();
+        q.questions = sel.iter().map(|&i| bank.questions[i].clone()).collect();
+        *self.quiz.write().unwrap() = Arc::new(q);
+    }
+}
+
 type Shared = Arc<App>;
+/// A player not heard from for this long counts as gone (their name may be reclaimed).
+const ACTIVE_FOR: Duration = Duration::from_secs(15);
 type Res = Result<Json<Value>, (StatusCode, Json<Value>)>;
 
 fn err(code: StatusCode, msg: &str) -> (StatusCode, Json<Value>) {
@@ -214,7 +243,7 @@ fn rank_of(rows: &[Row], i: usize) -> usize {
 
 fn build_state(app: &App, token: Option<&str>, host: bool) -> Result<Value, rusqlite::Error> {
     let c = app.db.lock().unwrap();
-    let quiz = &app.quiz;
+    let quiz = &*app.quiz();
     let g = load_game(&c, quiz);
     let rows = leaderboard(&c, quiz, &g)?;
     let now = now_ms();
@@ -320,6 +349,7 @@ struct StateQ {
 }
 
 async fn state(State(app): State<Shared>, Query(q): Query<StateQ>) -> Res {
+    if let Some(t) = q.token.as_deref() { app.touch(t); }
     build_state(&app, q.token.as_deref(), false).map(Json).map_err(internal)
 }
 
@@ -328,6 +358,9 @@ struct JoinReq {
     name: String,
     token: Option<String>,
     team: Option<usize>,
+    /// take over a name whose owner has gone quiet (lost phone session)
+    #[serde(default)]
+    reclaim: bool,
 }
 
 async fn join(State(app): State<Shared>, Json(req): Json<JoinReq>) -> Res {
@@ -339,6 +372,18 @@ async fn join(State(app): State<Shared>, Json(req): Json<JoinReq>) -> Res {
     if let Some(tok) = req.token.as_deref() {
         let existing: Option<String> = c.query_row("SELECT name FROM players WHERE token=?1", [tok], |r| r.get(0)).optional().map_err(internal)?;
         if let Some(n) = existing {
+            app.touch(tok);
+            return Ok(Json(json!({ "token": tok, "name": n })));
+        }
+    }
+    if req.reclaim {
+        let owner: Option<String> = c.query_row("SELECT token FROM players WHERE name=?1", [&name], |r| r.get(0)).optional().map_err(internal)?;
+        if let Some(tok) = owner {
+            if app.is_active(&tok) {
+                return Err(err(StatusCode::CONFLICT, "That player is still connected on another device"));
+            }
+            app.touch(&tok);
+            let n: String = c.query_row("SELECT name FROM players WHERE token=?1", [&tok], |r| r.get(0)).map_err(internal)?;
             return Ok(Json(json!({ "token": tok, "name": n })));
         }
     }
@@ -363,9 +408,12 @@ async fn join(State(app): State<Shared>, Json(req): Json<JoinReq>) -> Res {
     };
     let token: String = rand::thread_rng().sample_iter(&Alphanumeric).take(24).map(char::from).collect();
     match c.execute("INSERT INTO players(token,name,created_ms,team) VALUES(?1,?2,?3,?4)", params![token, name, now_ms(), team]) {
-        Ok(_) => Ok(Json(json!({ "token": token, "name": name }))),
+        Ok(_) => {
+            app.touch(&token);
+            Ok(Json(json!({ "token": token, "name": name })))
+        }
         Err(rusqlite::Error::SqliteFailure(e, _)) if e.code == rusqlite::ErrorCode::ConstraintViolation => {
-            Err(err(StatusCode::CONFLICT, "That name is already taken"))
+            Err((StatusCode::CONFLICT, Json(json!({ "error": "That name is already taken", "can_reclaim": true }))))
         }
         Err(e) => Err(internal(e)),
     }
@@ -384,18 +432,19 @@ struct AnswerReq {
 
 async fn answer(State(app): State<Shared>, Json(req): Json<AnswerReq>) -> Res {
     let c = app.db.lock().unwrap();
-    let g = load_game(&c, &app.quiz);
+    let quiz = app.quiz();
+    let g = load_game(&c, &quiz);
     let pid: Option<i64> = c.query_row("SELECT id FROM players WHERE token=?1", [&req.token], |r| r.get(0)).optional().map_err(internal)?;
     let Some(pid) = pid else { return Err(err(StatusCode::UNAUTHORIZED, "Unknown player, please rejoin")) };
     if g.phase != "question" {
         return Err(err(StatusCode::CONFLICT, "No question is open"));
     }
     let now = now_ms();
-    let limit = app.quiz.limit_ms(g.q);
+    let limit = quiz.limit_ms(g.q);
     if now > g.started_ms + limit + 1000 {
         return Err(err(StatusCode::CONFLICT, "Too late!"));
     }
-    if req.choice < 0 || req.choice as usize >= app.quiz.questions[g.q].options.len() {
+    if req.choice < 0 || req.choice as usize >= quiz.questions[g.q].options.len() {
         return Err(err(StatusCode::BAD_REQUEST, "Invalid choice"));
     }
     let elapsed = (now - g.started_ms).clamp(0, limit);
@@ -432,7 +481,8 @@ async fn player_start(State(app): State<Shared>, Json(req): Json<StartReq>) -> R
     if known.is_none() {
         return Err(err(StatusCode::UNAUTHORIZED, "Unknown player, please rejoin"));
     }
-    let g = load_game(&c, &app.quiz);
+    let quiz = app.quiz();
+    let g = load_game(&c, &quiz);
     if g.phase != "lobby" {
         return Err(err(StatusCode::CONFLICT, "Quiz already started"));
     }
@@ -443,14 +493,24 @@ async fn player_start(State(app): State<Shared>, Json(req): Json<StartReq>) -> R
 /// Auto mode: reveal when everyone answered or time is up, then move on after the pause.
 fn tick(app: &App) -> rusqlite::Result<()> {
     let c = app.db.lock().unwrap();
-    let mut g = load_game(&c, &app.quiz);
+    let quiz = app.quiz();
+    let mut g = load_game(&c, &quiz);
     let now = now_ms();
     match g.phase.as_str() {
         "question" => {
-            let players: i64 = c.query_row("SELECT COUNT(*) FROM players", [], |r| r.get(0))?;
-            let answered: i64 = c.query_row("SELECT COUNT(*) FROM answers WHERE q_index=?1", [g.q as i64], |r| r.get(0))?;
-            let over = now >= g.started_ms + app.quiz.limit_ms(g.q) + 1000;
-            if over || (players > 0 && answered >= players) {
+            // only players who are still connected must answer (so a left phone doesn't stall the quiz)
+            let mut st = c.prepare("SELECT p.token, EXISTS(SELECT 1 FROM answers a WHERE a.player_id=p.id AND a.q_index=?1) FROM players p")?;
+            let (mut players, mut answered, mut any_active) = (0i64, 0i64, false);
+            for row in st.query_map([g.q as i64], |r| Ok((r.get::<_, String>(0)?, r.get::<_, bool>(1)?)))? {
+                let (tok, done) = row?;
+                if done { answered += 1; }
+                let act = app.is_active(&tok);
+                any_active |= act;
+                if done || act { players += 1; }
+            }
+            drop(st);
+            let over = now >= g.started_ms + quiz.limit_ms(g.q) + 1000;
+            if over || (any_active && answered >= players) {
                 g.phase = "reveal".into();
                 kv_set(&c, "revealed_ms", &now.to_string())?;
                 save_game(&c, &g)?;
@@ -462,7 +522,7 @@ fn tick(app: &App) -> rusqlite::Result<()> {
                 // revealed by hand or before a restart: start the pause now
                 kv_set(&c, "revealed_ms", &now.to_string())?;
             } else if now >= rv + app.pause_ms {
-                if g.q + 1 < app.quiz.questions.len() {
+                if g.q + 1 < quiz.questions.len() {
                     g = Game { phase: "question".into(), q: g.q + 1, started_ms: now };
                 } else {
                     g.phase = "finished".into();
@@ -478,6 +538,7 @@ fn tick(app: &App) -> rusqlite::Result<()> {
             } else if now >= fin + app.restart_ms {
                 // new round: keep the players, wipe the answers, back to the lobby
                 c.execute_batch("DELETE FROM answers;")?;
+                app.reroll(&c);
                 save_game(&c, &Game { phase: "lobby".into(), q: 0, started_ms: 0 })?;
             }
         }
@@ -494,8 +555,9 @@ async fn host_action(
 ) -> Res {
     check_host(&app, &h)?;
     let c = app.db.lock().unwrap();
-    let mut g = load_game(&c, &app.quiz);
-    let total = app.quiz.questions.len();
+    let quiz = app.quiz();
+    let mut g = load_game(&c, &quiz);
+    let total = quiz.questions.len();
     let bad = |m: &str| Err(err(StatusCode::CONFLICT, m));
     match action.as_str() {
         "start" => {
@@ -517,6 +579,8 @@ async fn host_action(
         }
         "reset" => {
             c.execute_batch("DELETE FROM answers; DELETE FROM players;").map_err(internal)?;
+            app.seen.lock().unwrap().clear();
+            app.reroll(&c);
             g = Game { phase: "lobby".into(), q: 0, started_ms: 0 };
         }
         "kick" => {
@@ -557,11 +621,14 @@ fn load_quiz(src: &str, name: &str) -> Quiz {
 }
 
 /// Pick `n` question indices, spread round-robin over shuffled topics, then shuffle the order.
-fn pick_questions(qs: &[Question], n: usize) -> Vec<usize> {
+fn pick_questions(qs: &[Question], n: usize, exclude: &[usize]) -> Vec<usize> {
     use rand::seq::SliceRandom;
     let mut rng = rand::thread_rng();
+    // skip the previous round's questions when enough others remain
+    let skip = |i: usize| qs.len() - exclude.len().min(qs.len()) >= n && exclude.contains(&i);
     let mut by_topic: HashMap<String, Vec<usize>> = HashMap::new();
     for (i, q) in qs.iter().enumerate() {
+        if skip(i) { continue; }
         by_topic.entry(q.topic.clone().unwrap_or_default()).or_default().push(i);
     }
     let mut groups: Vec<Vec<usize>> = by_topic.into_values().collect();
@@ -664,6 +731,7 @@ async fn main() {
     let db = Connection::open(&db_path).expect("cannot open database");
     init_db(&db).expect("cannot init database");
 
+    let mut bank_src: Option<(Quiz, usize)> = None;
     let quiz: Quiz = if let Some(qp) = &quiz_path {
         // fixed, hand-written quiz
         if !std::path::Path::new(qp).exists() {
@@ -678,12 +746,13 @@ async fn main() {
             None => (DEFAULT_BANK.to_string(), "built-in bank"),
         };
         let mut bank = load_quiz(&src, name);
+        bank_src = Some((bank.clone(), n_pick));
         let saved: Option<Vec<usize>> = kv_get(&db, "selection")
             .filter(|_| kv_get(&db, "bank_len").as_deref() == Some(&bank.questions.len().to_string()))
             .map(|v| v.split(',').filter_map(|x| x.parse().ok()).collect())
             .filter(|v: &Vec<usize>| !v.is_empty() && v.iter().all(|&i| i < bank.questions.len()));
         let sel = saved.unwrap_or_else(|| {
-            let sel = pick_questions(&bank.questions, n_pick);
+            let sel = pick_questions(&bank.questions, n_pick, &[]);
             let _ = kv_set(&db, "selection", &sel.iter().map(|i| i.to_string()).collect::<Vec<_>>().join(","));
             let _ = kv_set(&db, "bank_len", &bank.questions.len().to_string());
             sel
@@ -696,7 +765,7 @@ async fn main() {
 
     let host_key = host_key.unwrap_or_else(|| rand::thread_rng().sample_iter(&Alphanumeric).take(8).map(char::from).collect());
     let base = public_url.unwrap_or_else(|| format!("http://{}:{}", lan_ip(), port)).trim_end_matches('/').to_string();
-    let app = Arc::new(App { quiz, db: Mutex::new(db), host_key: host_key.clone(), join_url: base.clone(), auto, pause_ms: pause_s * 1000, restart_ms: restart_s * 1000, teams });
+    let app = Arc::new(App { quiz: RwLock::new(Arc::new(quiz)), bank: bank_src, seen: Mutex::new(HashMap::new()), db: Mutex::new(db), host_key: host_key.clone(), join_url: base.clone(), auto, pause_ms: pause_s * 1000, restart_ms: restart_s * 1000, teams });
     if auto {
         let a = app.clone();
         tokio::spawn(async move {
